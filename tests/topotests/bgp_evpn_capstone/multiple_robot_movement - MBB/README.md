@@ -64,7 +64,7 @@ sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false MBB_CYCLES=4 \
   "bgp_evpn_capstone/multiple_robot_movement - MBB/test_mbb_multiple_movement.py"
 ```
 
-For a short validation use `MBB_CYCLES=1`, giving 24 planned moves. To display the existing route chart, start the visualizer first and set `ENABLE_LIVE_ROUTE_GRAPH=true`. Its route-count plot receives the regular sampler updates. The topology drawing does not model the additional bond cables.
+For a short validation use `MBB_CYCLES=1`, giving 24 planned moves. To display the existing route chart, start the visualizer first and set `ENABLE_LIVE_ROUTE_GRAPH=true`. Its route-count plot receives the regular sampler updates. Open <http://localhost:5001/> for the topology, which shows both robot access links during verified overlap.
 
 The MBB ARP sender is preloaded and sends without waiting for an ARP reply. The current BBM test starts Scapy for each request and waits for replies. A comparison of event timings or achieved move rate must account for that difference. Record both the handoff model and actual offered load with your results.
 

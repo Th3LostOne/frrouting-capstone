@@ -32,19 +32,42 @@ socketio = SocketIO(app, cors_allowed_origins="*")
 # Topology events kept so browsers that connect late (or refresh) see the graph.
 event_history = []
 
-# Samples from resource_monitor.py (CPU, memory, table sizes per switch).
-# They are kept apart from event_history: the /resource-chart page asks for
-# them once a second, so they are not replayed or broadcast to the other pages.
-# 2000 samples is roughly 30 minutes at one sample per second.
-resource_samples = deque(maxlen=2000)
-resource_lock = threading.Lock()
-# "run" changes on every RESOURCE_RESET (and server restart) so an open page
-# knows to start its graphs again; "seq" numbers the samples within a run.
-resource_state = {"run": int(time.time()), "seq": 0}
+class SampleStream:
+    """Keep a bounded history for one chart, with a cursor per viewer."""
+
+    def __init__(self, capacity):
+        self.samples = deque(maxlen=capacity)
+        self.lock = threading.Lock()
+        self.run = int(time.time() * 1000)
+        self.seq = 0
+
+    def reset(self):
+        with self.lock:
+            self.samples.clear()
+            self.run += 1
+            self.seq = 0
+
+    def append(self, sample):
+        with self.lock:
+            self.seq += 1
+            event = dict(sample, seq=self.seq)
+            event.setdefault("sent_at", time.time())
+            self.samples.append(event)
+
+    def read(self, run, after):
+        with self.lock:
+            if run != self.run:
+                after = 0
+            return {"run": self.run, "samples": [e for e in self.samples if e["seq"] > after]}
+
+
+resource_samples = SampleStream(2000)
+route_samples = SampleStream(120)
 
 
 @socketio.on('connect')
 def replay_history():
+    emit('network_event', {'action': 'RESET'})
     for event in event_history:
         emit('network_event', event)
 
@@ -67,18 +90,19 @@ def resource_chart():
     return render_template('resource_chart.html')
 
 
+def read_samples(stream):
+    """Read samples after this tab's cursor, or all retained rows on a new run."""
+    return stream.read(request.args.get('run', type=int), request.args.get('after', 0, type=int))
+
+
 @app.route('/resource-data')
 def resource_data():
-    """Return the resource samples newer than ?after=<seq>.
+    return read_samples(resource_samples)
 
-    A page that is still on an older run (?run=<id>) gets everything.
-    """
-    after = request.args.get('after', 0, type=int)
-    with resource_lock:
-        if request.args.get('run', -1, type=int) != resource_state["run"]:
-            after = 0
-        samples = [s for s in resource_samples if s["seq"] > after]
-        return {"run": resource_state["run"], "samples": samples}, 200
+
+@app.route('/route-data')
+def route_data():
+    return read_samples(route_samples)
 
 
 @app.route('/health')
@@ -89,28 +113,29 @@ def health():
 # HTTP POST /event is called by the Topotest file to push (send) new events
 @app.route('/event', methods=['POST'])
 def receive_event():
-    """Receive JSON from Topotest and broadcast it to all browser clients."""
+    """Store chart samples or broadcast topology events to the topology page."""
 
     # parse request JSON body into a Python dict/list (or None if missing).
     data = request.json
 
-    # resource monitor samples are stored for /resource-data, not broadcast.
-    if isinstance(data, dict) and data.get('action') in ('RESOURCE_RESET', 'RESOURCE_SAMPLE'):
-        with resource_lock:
-            if data['action'] == 'RESOURCE_RESET':
-                resource_samples.clear()
-                resource_state["run"] += 1
-                resource_state["seq"] = 0
-            else:
-                resource_state["seq"] += 1
-                data["seq"] = resource_state["seq"]
-                resource_samples.append(data)
-        return {"status": "success"}, 200
-
     if isinstance(data, dict):
-        if data.get('action') == 'RESET':
+        action = data.get('action')
+        if action in ('RESOURCE_RESET', 'RESOURCE_SAMPLE'):
+            if action == 'RESOURCE_RESET':
+                resource_samples.reset()
+            else:
+                resource_samples.append(data)
+            return {"status": "success"}, 200
+        if action in ('ROUTE_SAMPLE_RESET', 'ROUTE_SAMPLE'):
+            if action == 'ROUTE_SAMPLE_RESET':
+                route_samples.reset()
+            else:
+                route_samples.append(data)
+            return {"status": "success"}, 200
+
+        if action == 'RESET':
             event_history.clear()
-        elif data.get('action') not in ('PACKET_FLOW', 'ROUTE_SAMPLE', 'ROUTE_SAMPLE_RESET'):
+        elif action != 'PACKET_FLOW':
             event_history.append(data)
 
     # emit one Socket.IO event named `network_event` to every connected client.
@@ -125,7 +150,8 @@ if __name__ == '__main__':
     # Print startup banner so users know where to open the UI.
     print("=========================================")
     print(" EVPN Visualizer starting on port 5000")
-    print(" Open http://localhost:5000 in your browser")
+    print(" Topology:         http://localhost:5000/")
+    print(" EVPN routes:      http://localhost:5000/route-chart")
     print(" Switch resources: http://localhost:5000/resource-chart")
     print("=========================================")
 

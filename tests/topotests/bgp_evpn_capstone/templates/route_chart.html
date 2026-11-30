@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <title>EVPN BGP Route Live Chart</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+    <script src="{{ url_for('static', filename='sample_stream.js') }}"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
         :root {
@@ -79,6 +79,9 @@
             padding: 14px 16px 12px;
         }
 
+        .dashboard-links { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+        .dashboard-links a { color: var(--accent); }
+
         .chart-wrap {
             height: min(70vh, 560px);
         }
@@ -150,6 +153,10 @@
         </div>
 
         <div class="main">
+            <nav class="dashboard-links" aria-label="Other dashboards">
+                <a href="/" target="_blank" rel="noopener">Topology ↗</a>
+                <a href="/resource-chart" target="_blank" rel="noopener">Live switch resources ↗</a>
+            </nav>
             <div class="metric-select">
                 <button data-metric="macip" class="active">RT-2 MAC/IP routes</button>
                 <button data-metric="evpn">All EVPN routes</button>
@@ -168,7 +175,6 @@
     </div>
 
     <script>
-        var socket = io.connect('http://' + document.domain + ':' + location.port);
         var METRICS = ['macip', 'evpn', 'pfx_rcvd'];
         var COLORS = ['#39d0ff', '#ffd166', '#ef476f', '#06d6a0', '#c77dff', '#f78c6b', '#8ecae6'];
         var maxPoints = 120;
@@ -236,30 +242,23 @@
             chart.update('none');
         }
 
-        function pushSample(msg) {
-            if (!msg.metrics) {
-                return;
-            }
-            samples.push(msg);
-            if (samples.length > maxPoints) {
-                samples.shift();
-            }
+        function updateRoutes(newRun, received) {
+            if (newRun) samples = [];
+            if (!newRun && !received.length) return;
+            samples = samples.concat(received).slice(-maxPoints);
+            var latest = samples[samples.length - 1];
             METRICS.forEach(function(m) {
-                document.getElementById('total-' + m).textContent = String(msg.metrics[m].total);
+                document.getElementById('total-' + m).textContent = latest ? String(latest.metrics[m].total) : '0';
             });
             document.getElementById('sampleCount').textContent = String(samples.length);
-            document.getElementById('statusText').textContent = 'Live updates active';
             redraw();
         }
 
-        function resetSeries() {
-            samples.length = 0;
-            METRICS.forEach(function(m) {
-                document.getElementById('total-' + m).textContent = '0';
-            });
-            document.getElementById('sampleCount').textContent = '0';
-            document.getElementById('statusText').textContent = 'Waiting for samples...';
-            redraw();
+        function routeStatus(connected) {
+            var latest = samples[samples.length - 1];
+            document.getElementById('statusText').textContent = !connected ? 'Cannot reach visualizer server' :
+                !latest ? 'Waiting for route samples...' :
+                Date.now() / 1000 - latest.sent_at > 10 ? 'Last route samples retained' : 'Live updates active';
         }
 
         document.querySelectorAll('.metric-select button').forEach(function(btn) {
@@ -272,16 +271,7 @@
             });
         });
 
-        socket.on('network_event', function(msg) {
-            if (!msg) {
-                return;
-            }
-            if (msg.action === 'ROUTE_SAMPLE_RESET') {
-                resetSeries();
-            } else if (msg.action === 'ROUTE_SAMPLE') {
-                pushSample(msg);
-            }
-        });
+        watchSamples('/route-data', updateRoutes, routeStatus);
     </script>
 </body>
 </html>

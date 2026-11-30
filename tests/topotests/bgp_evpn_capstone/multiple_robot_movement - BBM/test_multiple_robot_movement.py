@@ -79,7 +79,7 @@ def run_learning(topology, move):
         move["learn_end"] = time.time()
 
 
-def move_robot(topology, move, start, links_lock):
+def move_robot(topology, move, start, links_lock, visualizer):
     """Move the leaf-facing veth, keeping Munet's cleanup metadata current."""
     host = move["robot"]
     src, dst = move["old_leaf"], move["new_leaf"]
@@ -95,6 +95,7 @@ def move_robot(topology, move, start, links_lock):
         old.cmd_raises(["ip", "link", "set", port, "nomaster"], timeout=5)
         move["detached"] = time.time()
         move["actual_leaf"] = None
+        visualizer.link("DEL_LINK", src, host)
         time.sleep(BREAK_S)
         old.cmd_raises(
             ["ip", "link", "set", port, "netns", str(new.pids[-1])], timeout=5
@@ -110,6 +111,7 @@ def move_robot(topology, move, start, links_lock):
         if not any(p["ifname"] == port and "UP" in p["flags"] for p in attached):
             raise RuntimeError(f"{port} is not up on {dst}/br1000")
         move.update(actual_leaf=dst, status="completed", attached=time.time())
+        visualizer.link("ADD_LINK", dst, host)
     except Exception as exc:
         move.update(status="failed", error=str(exc))
 
@@ -176,6 +178,7 @@ def test_multiple_robot_movement():
     out = Path(__file__).parent / "captures" / stamp
     out.mkdir(parents=True)
     resource_monitor = ResourceMonitor(topology, out)
+    visualizer = lab.MovementVisualizer(ROBOTS)
     vteps = {name: lab.LEAVES[name]["lo"] for name in MOVING_LEAVES}
     locations = {host: robot["home"] for host, robot in ROBOTS.items()}
     disabled, batches, captures = set(), [], {}
@@ -200,6 +203,7 @@ def test_multiple_robot_movement():
 
     try:
         resource_monitor.start()
+        visualizer.start()
         for spine in SPINES:
             captures[spine] = start_tshark(
                 topology.net[spine], out / f"{spine}-bgp.pcap",
@@ -233,7 +237,7 @@ def test_multiple_robot_movement():
                 batch["start"] = time.time()
                 if active:
                     barrier = threading.Barrier(len(active))
-                    jobs = [workers.submit(move_robot, topology, move, barrier, links_lock)
+                    jobs = [workers.submit(move_robot, topology, move, barrier, links_lock, visualizer)
                             for move in active]
                     for job in jobs:
                         job.result()
@@ -257,6 +261,7 @@ def test_multiple_robot_movement():
         time.sleep(DWELL_S)
         run["after"] = snapshot(topology)
     finally:
+        visualizer.stop()
         resource_monitor.stop()
         for capture in captures.values():
             capture.stop()

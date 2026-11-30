@@ -161,13 +161,14 @@ def check_port(node, interface, master=None):
             raise RuntimeError(f"{node.name}/{interface} is not on {master}")
 
 
-def handoff(topology, move, interfaces, agent, barrier):
+def handoff(topology, move, interfaces, agent, barrier, visualizer):
     host = move["robot"]
     node = topology.net[host]
     old, new = topology.net[move["old_leaf"]], topology.net[move["new_leaf"]]
     old_if, new_if = interfaces[move["old_leaf"]], interfaces[move["new_leaf"]]
     port = f"eth-{host}"
     switched = False
+    new_link_shown = False
     try:
         barrier.wait(timeout=10)
         move["started"] = time.time()
@@ -180,6 +181,8 @@ def handoff(topology, move, interfaces, agent, barrier):
         check_port(old, port, "br1000")
         check_port(node, new_if)
         move["new_link_ready"] = time.time()
+        visualizer.link("ADD_LINK", move["new_leaf"], host)
+        new_link_shown = True
         node.cmd_raises(["ip", "link", "set", "bond0", "type", "bond",
                          "active_slave", new_if])
         switched = True
@@ -198,6 +201,7 @@ def handoff(topology, move, interfaces, agent, barrier):
         old.cmd_raises(["ip", "link", "set", port, "nomaster"])
         move["old_link_removed"] = time.time()
         move.update(status="completed", actual_leaf=move["new_leaf"])
+        visualizer.link("DEL_LINK", move["old_leaf"], host)
     except Exception as exc:
         move.update(status="failed", error=str(exc))
         if "learn_start" in move and "learn_end" not in move:
@@ -216,6 +220,9 @@ def handoff(topology, move, interfaces, agent, barrier):
             new.cmd_raises(["ip", "link", "set", port, "nomaster"])
             move["actual_leaf"] = move["old_leaf"]
             move["rollback"] = "restored old attachment"
+            if new_link_shown:
+                visualizer.link("DEL_LINK", move["new_leaf"], host)
+                visualizer.link("ADD_LINK", move["old_leaf"], host)
         except Exception as cleanup_error:
             move.update(actual_leaf=None, rollback_error=str(cleanup_error))
 
@@ -246,6 +253,7 @@ def test_mbb_multiple_movement():
     out = CWD / "captures" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S-%fZ")
     out.mkdir(parents=True)
     resource_monitor = ResourceMonitor(topology, out)
+    visualizer = lab.MovementVisualizer(bbm.ROBOTS)
     plan = [{
         "batch": index + 1, "cycle": index // len(bbm.CYCLE_OFFSETS) + 1,
         "moves": [
@@ -269,6 +277,7 @@ def test_mbb_multiple_movement():
     print(f"\nMBB results: {out}", flush=True)
     try:
         resource_monitor.start()
+        visualizer.start()
         for host, robot in bbm.ROBOTS.items():
             run["interfaces"][host] = configure_robot(topology, host)
             agents[host] = RobotAgent(
@@ -319,7 +328,7 @@ def test_mbb_multiple_movement():
                     barrier = threading.Barrier(len(active))
                     jobs = [workers.submit(
                         handoff, topology, move, run["interfaces"][move["robot"]],
-                        agents[move["robot"]], barrier,
+                        agents[move["robot"]], barrier, visualizer,
                     ) for move in active]
                     for job in jobs:
                         job.result()
@@ -336,6 +345,7 @@ def test_mbb_multiple_movement():
         time.sleep(max(DWELL_S, 1))
         run["after"] = bbm.snapshot(topology)
     finally:
+        visualizer.stop()
         resource_monitor.stop()
         if observer:
             observer.stop()

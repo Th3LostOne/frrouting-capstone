@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta charset="utf-8">
     <title>EVPN Mobility Visualizer</title>
 
     <!-- load Socket.IO client so this page can receive real-time events from Flask-SocketIO -->
@@ -44,6 +45,8 @@
             line-height: 1.6;
         }
 
+        #dashboard-links { display: grid; gap: 4px; font-size: 13px; }
+        #dashboard-links a { color: #8acbff; }
         .toggle-row { display: flex; align-items: center; gap: 8px; }
         .toggle-row input { accent-color: #4da6ff; }
 
@@ -60,7 +63,12 @@
         <h3 style="margin-top: 0;">EVPN Topology</h3>
 
         <!-- quick visual key for graph node categories. -->
-        <p>🔴 Spine <br>🔵 VTEP <br>🟢 Host <br>🟡 VM (Mobile)</p>
+        <p>🔴 Spine <br>🔵 VTEP <br>🟢 Host <br>🟡 Moving robot / VM</p>
+        <p id="topology-status" role="status">Loading graph libraries…</p>
+        <nav id="dashboard-links" aria-label="Other dashboards">
+            <a href="/route-chart" target="_blank" rel="noopener">EVPN route chart ↗</a>
+            <a href="/resource-chart" target="_blank" rel="noopener">Live switch resources ↗</a>
+        </nav>
 
         <div id="packet-controls">
             <strong>Packet Overlay</strong>
@@ -80,6 +88,12 @@
 
     <!-- client-side logic for creating graph objects and processing live events -->
     <script>
+        var statusText = document.getElementById('topology-status');
+        if (typeof vis === 'undefined' || typeof io === 'undefined') {
+            statusText.textContent = 'Graph libraries failed to load. Check browser network access and refresh.';
+            throw new Error('Topology libraries unavailable');
+        }
+
         var nodes = new vis.DataSet([]);
         var edges = new vis.DataSet([]);
         var container = document.getElementById('mynetwork');
@@ -109,6 +123,10 @@
         var vmAnimations = new Map();
         var nodeTypeById = new Map();
         var hostVmSlots = new Map();
+        var mobileRobots = new Set();
+        var robotLeaf = new Map();
+        var topologyReady = false;
+        var fitTimer;
         var typeToNodeIds = {
             spine: [],
             vtep: [],
@@ -218,14 +236,15 @@
                 Math.max(ANIMATION_MIN_MS, distance * ANIMATION_MS_PER_PIXEL)
             );
 
+            var existing = vmAnimations.get(id);
+            if (existing !== undefined) {
+                cancelAnimationFrame(existing);
+                vmAnimations.delete(id);
+            }
+
             if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) {
                 nodes.update({ id: id, x: targetX, y: targetY, fixed: { x: true, y: true }, physics: false });
                 return;
-            }
-
-            var existing = vmAnimations.get(id);
-            if (existing) {
-                cancelAnimationFrame(existing);
             }
 
             var started = performance.now();
@@ -275,6 +294,10 @@
             if (animate) {
                 animateNodeTo(id, x, y, animationOptions);
                 return;
+            }
+            if (vmAnimations.has(id)) {
+                cancelAnimationFrame(vmAnimations.get(id));
+                vmAnimations.delete(id);
             }
             nodes.update({ id: id, x: x, y: y, fixed: { x: true, y: true }, physics: false });
         }
@@ -524,10 +547,76 @@
             }
         });
 
-        var socket = io.connect('http://' + document.domain + ':' + location.port);
+        function layoutRobots(leafId, animate) {
+            var leaf = nodes.get(leafId);
+            if (!leaf) return;
+            var robots = Array.from(mobileRobots).filter(function(robot) {
+                return robotLeaf.get(robot) === leafId;
+            }).sort();
+            robots.forEach(function(robot, index) {
+                var x = leaf.x + (index - (robots.length - 1) / 2) * 42;
+                setFixedPosition(robot, x, LEVEL_Y.host - 60, animate, {
+                    preferHorizontal: true
+                });
+            });
+        }
+
+        function resetTopology() {
+            vmAnimations.forEach(function(frame) { cancelAnimationFrame(frame); });
+            vmAnimations.clear();
+            activePacketDots.splice(0).forEach(function(dot) { dot.remove(); });
+            edges.clear();
+            nodes.clear();
+            nodeConfigs.clear();
+            vmCurrentHost.clear();
+            hostToVms.clear();
+            hostVmSlots.clear();
+            nodeTypeById.clear();
+            mobileRobots.clear();
+            robotLeaf.clear();
+            Object.values(typeToNodeIds).forEach(function(row) { row.length = 0; });
+            configPanel.style.display = 'none';
+            clearTimeout(fitTimer);
+            topologyReady = false;
+            statusText.textContent = 'Waiting for test topology…';
+        }
+
+        function fitTopology() {
+            clearTimeout(fitTimer);
+            fitTimer = setTimeout(function() {
+                if (nodes.length) network.fit({animation: false});
+                topologyReady = nodes.length > 0;
+                if (topologyReady) statusText.textContent = 'Receiving test events';
+            }, 100);
+        }
+
+        var socket = io();
+        socket.on('connect', function() {
+            statusText.textContent = nodes.length ? 'Receiving test events' : 'Waiting for test topology…';
+        });
+        socket.on('connect_error', function() { statusText.textContent = 'Cannot connect to visualizer server'; });
+        socket.on('disconnect', function() { statusText.textContent = 'Visualizer disconnected'; });
 
         socket.on('network_event', function(msg) {
-            if (msg.action === 'ADD_NODE') {
+            if (!msg) return;
+            if (msg.action === 'RESET') {
+                resetTopology();
+            } else if (msg.action === 'MARK_MOBILE') {
+                msg.ids.forEach(function(id) {
+                    if (!nodes.get(id)) return;
+                    mobileRobots.add(id);
+                    nodes.update({id: id, size: 13, color: {background: '#ffdc62', border: '#ffffff'}});
+                    var edge = edges.get().find(function(e) {
+                        return e.to === id && nodeTypeById.get(e.from) === 'vtep';
+                    });
+                    if (edge) {
+                        robotLeaf.set(id, edge.from);
+                        edges.update({id: edge.id, color: {color: '#ffdc62'}});
+                    }
+                });
+                new Set(robotLeaf.values()).forEach(function(leaf) { layoutRobots(leaf); });
+                fitTopology();
+            } else if (msg.action === 'ADD_NODE') {
                 if (!nodes.get(msg.id)) {
                     let color, size, x, y;
                     
@@ -569,16 +658,23 @@
                     if (msg.type === 'spine' || msg.type === 'vtep' || msg.type === 'host') {
                         registerStaticNode(msg.id, msg.type);
                     }
+                    fitTopology();
                 }
             } 
             else if (msg.action === 'ADD_LINK') {
                 let edgeId = msg.source + '-' + msg.target;
                 if (!edges.get(edgeId)) {
-                    let color = isVmLikeNode(msg.source) ? '#ffff4d' : '#888888';
+                    let color = mobileRobots.has(msg.target) ? '#ffdc62' :
+                        isVmLikeNode(msg.source) ? '#ffff4d' : '#888888';
                     edges.add({id: edgeId, from: msg.source, to: msg.target, color: {color: color}});
                 }
 
-                if (isVmLikeNode(msg.source) && msg.target.startsWith('host')) {
+                if (mobileRobots.has(msg.target) && nodeTypeById.get(msg.source) === 'vtep') {
+                    var previousLeaf = robotLeaf.get(msg.target);
+                    robotLeaf.set(msg.target, msg.source);
+                    if (previousLeaf && previousLeaf !== msg.source) layoutRobots(previousLeaf, topologyReady);
+                    layoutRobots(msg.source, topologyReady);
+                } else if (isVmLikeNode(msg.source) && msg.target.startsWith('host')) {
                     registerVmOnHost(msg.source, msg.target);
                 }
             }
@@ -586,7 +682,18 @@
                 let edgeId = msg.source + '-' + msg.target;
                 if (edges.get(edgeId)) edges.remove(edgeId);
 
-                if (isVmLikeNode(msg.source) && msg.target.startsWith('host')) {
+                if (robotLeaf.get(msg.target) === msg.source) {
+                    var remaining = edges.get().find(function(e) {
+                        return e.to === msg.target && nodeTypeById.get(e.from) === 'vtep';
+                    });
+                    if (remaining) {
+                        robotLeaf.set(msg.target, remaining.from);
+                        layoutRobots(remaining.from, topologyReady);
+                    } else {
+                        robotLeaf.delete(msg.target);
+                    }
+                    layoutRobots(msg.source, topologyReady);
+                } else if (isVmLikeNode(msg.source) && msg.target.startsWith('host')) {
                     unregisterVmFromHost(msg.source, msg.target);
                 }
             }

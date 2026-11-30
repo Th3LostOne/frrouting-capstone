@@ -33,6 +33,7 @@ This test only validates that the fabric comes up:
 
 import json
 import os
+import queue
 import sys
 import threading
 import time
@@ -146,6 +147,30 @@ def _viz_post(event):
         return True
     except (urllib.error.URLError, OSError):
         return False
+
+
+class MovementVisualizer(threading.Thread):
+    """Publish verified link changes off the handoff workers' timing path."""
+
+    def __init__(self, robots):
+        super().__init__(daemon=True)
+        self.events = queue.SimpleQueue()
+        self.events.put({"action": "MARK_MOBILE", "ids": list(robots)})
+
+    def link(self, action, leaf, robot):
+        if self.is_alive():
+            self.events.put({"action": action, "source": leaf, "target": robot})
+
+    def run(self):
+        while True:
+            event = self.events.get()
+            if event is None or not _viz_post(event):
+                return
+
+    def stop(self):
+        if self.is_alive():
+            self.events.put(None)
+            self.join(timeout=2)
 
 
 def _viz_publish_topology():

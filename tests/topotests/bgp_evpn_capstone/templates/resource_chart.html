@@ -10,7 +10,7 @@
 </style>
 </head>
 <body><main>
-<header><div><div class="eyebrow">WAREHOUSE MOBILITY / CONTROL PLANE</div><h1>Live switch resources</h1><p>Follow routing work across the leaves and spines as robots move.</p></div><nav aria-label="Other dashboards"><a href="/">Topology</a><a href="/route-chart">EVPN route chart ↗</a></nav></header>
+<header><div><div class="eyebrow">WAREHOUSE MOBILITY / CONTROL PLANE</div><h1>Live switch resources</h1><p>Follow routing work across the leaves and spines as robots move.</p></div><nav aria-label="Other dashboards"><a href="/" target="_blank" rel="noopener">Topology ↗</a><a href="/route-chart" target="_blank" rel="noopener">EVPN route chart ↗</a></nav></header>
 <section class="status" aria-live="polite"><div><div id="state">Waiting for a monitored test</div><p id="run">Start the visualizer first, then run the BBM test with resource monitoring enabled.</p></div><div><span id="count">0</span> switch samples · <span id="age">no data yet</span></div></section>
 <div class="controls"><div id="nodes" aria-label="Switches to display"></div><label>Time window <select id="window"><option value="180">Last 3 minutes</option><option value="600">Last 10 minutes</option><option value="Infinity">Entire retained run</option></select></label></div>
 <section class="grid" id="charts" aria-label="Resource graphs"></section>
@@ -18,12 +18,13 @@
 <div class="tablewrap"><table><caption>Latest measurements</caption><thead><tr><th>Switch</th><th>bgpd CPU</th><th>zebra CPU</th><th>bgpd MB</th><th>zebra MB</th><th>EVPN prefixes</th><th>InQ / OutQ</th><th>Peers up / total</th><th>Sampling error</th></tr></thead><tbody id="latest"></tbody></table></div>
 <p class="foot">System samples: normally 1 s · FRR queries: normally 5 s. Daemon CPU: 100% = one core. Machine CPU covers the shared Colima VM. BGP message rates include all BGP message types. InQ/OutQ are sampled FRR queues; short spikes between samples can be missed. CSVs remain in the run's capture folder after the page closes.</p>
 </main>
+<script src="{{ url_for('static', filename='sample_stream.js') }}"></script>
 <script>
 'use strict';
 const colors=['#53d2ff','#ffcb68','#f07aa5','#40d4ac','#bd9aff','#f59667','#8db8ff'];
 const knownNodes=['leaf1','leaf2','leaf3','leaf4','leaf5','spine1','spine2'];
 const series=new Map(), previous=new Map(), latest=new Map(), disabled=new Set();
-let runId=null, after=0, rowCount=0, lastSent=0, runLabel='', complete=false;
+let rowCount=0, lastSent=0, runLabel='', complete=false;
 const sum=(r,...keys)=>keys.every(k=>r[k]!==undefined && r[k]!==null && r[k]!=='') ? keys.reduce((n,k)=>n+Number(r[k]),0) : null;
 const mb=(r,k)=>sum(r,k)===null?null:Number(r[k])/1024;
 // First ten panels match plot_resources.py. The extra panels show measured queues and sessions.
@@ -84,6 +85,7 @@ function render(){
  const start=Math.max(0,end-Number(document.getElementById('window').value));
  for(const p of panels){
   const canvas=elements.get(p[0]),rect=canvas.getBoundingClientRect(),w=rect.width,h=rect.height,dpr=window.devicePixelRatio||1;
+  if(w<=0 || h<=0)continue;
   canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);const ctx=canvas.getContext('2d');ctx.scale(dpr,dpr);
   const left=48,right=w-14,top=12,bottom=h-28;
   let ymax=0,hasData=false;
@@ -107,18 +109,14 @@ function status(connected){
  document.getElementById('count').textContent=rowCount.toLocaleString();document.getElementById('age').textContent=age===null?'no data yet':Math.floor(age)+' s since last update';
  document.getElementById('run').textContent=runLabel||'Start the visualizer first, then run the BBM test with resource monitoring enabled.';
 }
-async function poll(){
- try{
-  const query=new URLSearchParams({after:String(after),run:String(runId===null?-1:runId)});
-  const response=await fetch('/resource-data?'+query,{cache:'no-store',signal:AbortSignal.timeout(4000)});if(!response.ok)throw new Error('HTTP '+response.status);
-  const data=await response.json();if(runId!==data.run){reset();after=0;runId=data.run;}
-  for(const event of data.samples){if(event.seq>after){accept(event);after=event.seq;}}
-  status(true);render();
- }catch(error){status(false);}finally{setTimeout(poll,1000);}
-}
 document.getElementById('window').addEventListener('change',render);
 new ResizeObserver(render).observe(document.getElementById('charts'));
-render();poll();
+render();
+watchSamples('/resource-data', (newRun, samples) => {
+ if(newRun)reset();
+ for(const event of samples)accept(event);
+ if(newRun || samples.length)render();
+}, status);
 </script>
 </body>
 </html>

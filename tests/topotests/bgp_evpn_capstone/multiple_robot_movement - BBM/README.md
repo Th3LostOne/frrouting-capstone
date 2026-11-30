@@ -4,9 +4,19 @@ Run the six-robot EVPN correctness experiment inside `frr-dev`.
 
 ```bash
 cd /home/frr/frr/tests/topotests
-sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false pytest -s -q \
-  bgp_evpn_capstone/multiple_robot_movement/test_multiple_robot_movement.py
+sudo -E env ENABLE_LIVE_ROUTE_GRAPH=true ENABLE_LIVE_RESOURCE_GRAPH=true pytest -s -q \
+  "bgp_evpn_capstone/multiple_robot_movement - BBM/test_multiple_robot_movement.py"
 ```
+
+Start `python3 visualizer_server.py` from the capstone directory in a separate
+container terminal before starting pytest. Open these three pages on your Mac:
+
+- <http://localhost:5001/> for the topology and moving robots.
+- <http://localhost:5001/route-chart> for EVPN route counts.
+- <http://localhost:5001/resource-chart> for CPU, memory, and other switch metrics.
+
+Links between the dashboards open in separate tabs. Both charts can run during
+the same test. To omit either feed, set its `ENABLE_LIVE_*_GRAPH` flag to `false`.
 
 The test uses the existing five-leaf, two-spine topology. Two robots start on each of
 `leaf1`, `leaf2`, and `leaf3`. Each follows the same pattern relative to its home
