@@ -1,0 +1,41 @@
+{
+  "mode": "BBM",
+  "policy": "DAD disabled in running config",
+  "leaves": {
+    "leaf1": {
+      "asn": 65011,
+      "dad_before": true,
+      "dad_during_run": false,
+      "freeze_during_run": false
+    },
+    "leaf2": {
+      "asn": 65012,
+      "dad_before": true,
+      "dad_during_run": false,
+      "freeze_during_run": false
+    },
+    "leaf3": {
+      "asn": 65013,
+      "dad_before": true,
+      "dad_during_run": false,
+      "freeze_during_run": false
+    },
+    "leaf4": {
+      "asn": 65014,
+      "dad_before": true,
+      "dad_during_run": false,
+      "freeze_during_run": false
+    },
+    "leaf5": {
+      "asn": 65015,
+      "dad_before": true,
+      "dad_during_run": false,
+      "freeze_during_run": false
+    }
+  },
+  "transit_spines": [
+    "spine1",
+    "spine2"
+  ],
+  "pytest_exit_code": 0
+}
