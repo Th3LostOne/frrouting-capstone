@@ -1,6 +1,7 @@
-"""Eight coordinated break-before-make batches on the capstone fabric."""
+"""Coordinated break-before-make batches on the capstone fabric."""
 
 import json
+import os
 import shutil
 import threading
 import time
@@ -40,6 +41,38 @@ ROBOTS = {
 }
 # A -> B -> C -> B -> A, offset by each robot's home leaf.
 CYCLE_OFFSETS = (1, 2, 1, 0)
+
+
+def get_movement_cycles(legacy_env=None):
+    """Read the cycle count, with an optional fallback for older commands."""
+    setting = "MOVEMENT_CYCLES"
+    if legacy_env and setting not in os.environ and legacy_env in os.environ:
+        setting = legacy_env
+    value = os.environ.get(setting, "4")
+    try:
+        cycles = int(value)
+        if cycles > 0:
+            return cycles
+    except ValueError:
+        pass
+    raise ValueError(f"{setting} must be a positive integer (got {value!r})")
+
+
+def build_movement_plan(cycles):
+    """Build the same batches for either handoff method."""
+    return [{
+        "batch": index + 1,
+        "cycle": index // len(CYCLE_OFFSETS) + 1,
+        "moves": [
+            {"robot": host, "new_leaf": MOVING_LEAVES[
+                (MOVING_LEAVES.index(robot["home"]) + offset) % len(MOVING_LEAVES)
+            ]}
+            for host, robot in ROBOTS.items()
+        ],
+    } for index, offset in enumerate(CYCLE_OFFSETS * cycles)]
+
+
+CYCLES = get_movement_cycles()
 
 ARP_REQUEST = """
 import sys
@@ -182,16 +215,7 @@ def test_multiple_robot_movement():
     vteps = {name: lab.LEAVES[name]["lo"] for name in MOVING_LEAVES}
     locations = {host: robot["home"] for host, robot in ROBOTS.items()}
     disabled, batches, captures = set(), [], {}
-    plan = [{
-        "batch": index + 1,
-        "cycle": index // len(CYCLE_OFFSETS) + 1,
-        "moves": [
-            {"robot": host, "new_leaf": MOVING_LEAVES[
-                (MOVING_LEAVES.index(robot["home"]) + offset) % len(MOVING_LEAVES)
-            ]}
-            for host, robot in ROBOTS.items()
-        ],
-    } for index, offset in enumerate(CYCLE_OFFSETS * 4)]
+    plan = build_movement_plan(CYCLES)
     run = {
         "robots": ROBOTS, "vteps": vteps, "observer": OBSERVER, "break_s": BREAK_S,
         "dwell_after_learning_s": DWELL_S, "spine_peers": peer_addresses(topology),
@@ -271,7 +295,8 @@ def test_multiple_robot_movement():
 
     summary = analyze_movement.analyze(out)
     print(f"Summary: {out / 'analysis' / 'summary.json'}")
-    assert summary["moves_completed"] == 96, "See movement.json for failed attachments"
+    expected_moves = sum(len(batch["moves"]) for batch in plan)
+    assert summary["moves_completed"] == expected_moves, "See movement.json for failed attachments"
     assert set(run["capture_returncodes"].values()) == {0}, "Check capture logs"
     assert not summary["capture_errors"], "Check analysis/summary.json for decode errors"
     # Protocol mismatches are findings and are reported separately from harness failures.

@@ -15,7 +15,7 @@
 <div class="controls"><div id="nodes" aria-label="Switches to display"></div><label>Time window <select id="window"><option value="180">Last 3 minutes</option><option value="600">Last 10 minutes</option><option value="Infinity">Entire retained run</option></select></label></div>
 <section class="grid" id="charts" aria-label="Resource graphs"></section>
 <p class="hint">Horizontal axis: seconds since monitoring started. One color per switch; select switches above to compare them. Missing values stay blank. Rate graphs need two samples.</p>
-<div class="tablewrap"><table><caption>Latest measurements</caption><thead><tr><th>Switch</th><th>bgpd CPU</th><th>zebra CPU</th><th>bgpd MB</th><th>zebra MB</th><th>EVPN prefixes</th><th>InQ / OutQ</th><th>Peers up / total</th><th>Sampling error</th></tr></thead><tbody id="latest"></tbody></table></div>
+<div class="tablewrap"><table><caption>Latest measurements</caption><thead><tr><th>Switch</th><th>bgpd CPU</th><th>zebra CPU</th><th>EVPN prefixes</th><th>InQ / OutQ</th><th>Peers up / total</th><th>Sampling error</th></tr></thead><tbody id="latest"></tbody></table></div>
 <p class="foot">System samples: normally 1 s · FRR queries: normally 5 s. Daemon CPU: 100% = one core. Machine CPU covers the shared Colima VM. BGP message rates include all BGP message types. InQ/OutQ are sampled FRR queues; short spikes between samples can be missed. CSVs remain in the run's capture folder after the page closes.</p>
 </main>
 <script src="{{ url_for('static', filename='sample_stream.js') }}"></script>
@@ -26,15 +26,9 @@ const knownNodes=['leaf1','leaf2','leaf3','leaf4','leaf5','spine1','spine2'];
 const series=new Map(), previous=new Map(), latest=new Map(), disabled=new Set();
 let rowCount=0, lastSent=0, runLabel='', complete=false;
 const sum=(r,...keys)=>keys.every(k=>r[k]!==undefined && r[k]!==null && r[k]!=='') ? keys.reduce((n,k)=>n+Number(r[k]),0) : null;
-const mb=(r,k)=>sum(r,k)===null?null:Number(r[k])/1024;
-// First ten panels match plot_resources.py. The extra panels show measured queues and sessions.
 const panels=[
  ['bgpd-cpu','bgpd CPU','% of one core','system',r=>sum(r,'bgpd_cpu_pct')],
  ['zebra-cpu','zebra CPU','% of one core','system',r=>sum(r,'zebra_cpu_pct')],
- ['bgpd-memory','bgpd memory','MB','system',r=>mb(r,'bgpd_rss_kb')],
- ['zebra-memory','zebra memory','MB','system',r=>mb(r,'zebra_rss_kb')],
- ['mac-table','MAC table · kernel','distinct local + remote MACs','system',r=>sum(r,'k_fdb_local','k_fdb_remote')],
- ['vrf-routes','Routes in tenant VRF','BGP routes in VRF500','system',r=>sum(r,'k_vrf_routes')],
  ['evpn-routes','EVPN table · BGP','prefixes, all EVPN route types','frr',r=>sum(r,'bgp_evpn_prefixes')],
  ['bgp-messages','BGP messages','sent + received / second','frr',r=>sum(r,'bgp_msgs_rcvd','bgp_msgs_sent'),true],
  ['bestpath-runs','BGP best-path calculations','calculations / second','frr',r=>sum(r,'bgp_bestpath_runs'),true],
@@ -76,8 +70,8 @@ const fmt=(v,d=1)=>v===null||v===undefined||!Number.isFinite(Number(v))?'—':Nu
 function table(){
  const body=document.getElementById('latest');body.replaceChildren();
  for(const node of knownNodes){const item=latest.get(node);if(!item)continue;const s=item.system||{},f=item.frr||{};
-  const values=[node,fmt(s.bgpd_cpu_pct)+'%',fmt(s.zebra_cpu_pct)+'%',fmt(mb(s,'bgpd_rss_kb')),fmt(mb(s,'zebra_rss_kb')),fmt(f.bgp_evpn_prefixes,0),fmt(f.bgp_inq,0)+' / '+fmt(f.bgp_outq,0),fmt(f.bgp_peers_up,0)+' / '+fmt(f.bgp_peers,0),[s.error,f.error].filter(Boolean).join('; ')||'—'];
-  const tr=document.createElement('tr');for(let i=0;i<values.length;i++){const td=document.createElement('td');td.textContent=values[i];if(i===0)td.style.color=color(node);if(i===8 && values[i]!=='—')td.className='error';tr.appendChild(td);}body.appendChild(tr);
+  const values=[node,fmt(s.bgpd_cpu_pct)+'%',fmt(s.zebra_cpu_pct)+'%',fmt(f.bgp_evpn_prefixes,0),fmt(f.bgp_inq,0)+' / '+fmt(f.bgp_outq,0),fmt(f.bgp_peers_up,0)+' / '+fmt(f.bgp_peers,0),[s.error,f.error].filter(Boolean).join('; ')||'—'];
+  const tr=document.createElement('tr');for(let i=0;i<values.length;i++){const td=document.createElement('td');td.textContent=values[i];if(i===0)td.style.color=color(node);if(i===values.length-1 && values[i]!=='—')td.className='error';tr.appendChild(td);}body.appendChild(tr);
  }
 }
 function render(){

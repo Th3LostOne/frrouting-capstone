@@ -36,7 +36,7 @@ lab = bbm.lab
 setup_module = lab.setup_module
 teardown_module = lab.teardown_module
 
-CYCLES = int(os.environ.get("MBB_CYCLES", "4"))
+CYCLES = bbm.get_movement_cycles(legacy_env="MBB_CYCLES")
 OVERLAP_S = float(os.environ.get("MBB_OVERLAP_S", "0.5"))
 DWELL_S = float(os.environ.get("MBB_DWELL_S", "2.0"))
 POLL_S = 0.1
@@ -242,7 +242,7 @@ def save_interfaces(topology, out, run):
 
 
 def test_mbb_multiple_movement():
-    assert CYCLES > 0 and all(math.isfinite(t) and t >= 0 for t in (OVERLAP_S, DWELL_S))
+    assert all(math.isfinite(t) and t >= 0 for t in (OVERLAP_S, DWELL_S))
     topology = lab.get_topogen()
     if topology.routers_have_failure():
         pytest.skip(topology.errors)
@@ -254,14 +254,7 @@ def test_mbb_multiple_movement():
     out.mkdir(parents=True)
     resource_monitor = ResourceMonitor(topology, out)
     visualizer = lab.MovementVisualizer(bbm.ROBOTS)
-    plan = [{
-        "batch": index + 1, "cycle": index // len(bbm.CYCLE_OFFSETS) + 1,
-        "moves": [
-            {"robot": host, "new_leaf": bbm.MOVING_LEAVES[
-                (bbm.MOVING_LEAVES.index(info["home"]) + offset) % len(bbm.MOVING_LEAVES)
-            ]} for host, info in bbm.ROBOTS.items()
-        ],
-    } for index, offset in enumerate(bbm.CYCLE_OFFSETS * CYCLES)]
+    plan = bbm.build_movement_plan(CYCLES)
     run = {
         "mode": "MBB", "robots": bbm.ROBOTS, "observer": bbm.OBSERVER,
         "vteps": {leaf: lab.LEAVES[leaf]["lo"] for leaf in bbm.MOVING_LEAVES},

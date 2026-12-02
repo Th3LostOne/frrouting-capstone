@@ -240,9 +240,9 @@ sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false pytest -s -q \
 - `resources-system.csv` and `resources-frr.csv`;
 - `analysis/` with `summary.json`, `rt2_events.csv` and `report.md`.
 
-`BREAK_S`, `DWELL_S` and the cycle count are constants at the top of
-`test_multiple_robot_movement.py`, not environment variables. Edit the file to
-change them.
+Set `MOVEMENT_CYCLES` to change the move count. Each cycle adds four batches
+of six moves. BBM timing is set by `BREAK_S` and `DWELL_S` in
+`test_multiple_robot_movement.py`.
 
 ### 4.7 Six robots, make-before-break: `multiple_robot_movement - MBB/`
 
@@ -262,11 +262,11 @@ sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false pytest -s -q \
   "bgp_evpn_capstone/multiple_robot_movement - MBB/test_mbb_multiple_movement.py"
 
 # Short check: 1 cycle = 24 moves
-sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false MBB_CYCLES=1 pytest -s -q \
+sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false MOVEMENT_CYCLES=1 pytest -s -q \
   "bgp_evpn_capstone/multiple_robot_movement - MBB/test_mbb_multiple_movement.py"
 
 # Change overlap and dwell
-sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false MBB_CYCLES=4 MBB_OVERLAP_S=0.5 MBB_DWELL_S=2.0 \
+sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false MOVEMENT_CYCLES=4 MBB_OVERLAP_S=0.5 MBB_DWELL_S=2.0 \
   pytest -s -q "bgp_evpn_capstone/multiple_robot_movement - MBB/test_mbb_multiple_movement.py"
 
 # With the live resource dashboard (start visualizer_server.py first)
@@ -456,7 +456,7 @@ Set these in front of `pytest` with `sudo -E env NAME=value ... pytest ...`.
 | `VISUALIZER_EVENT_URL` | `http://127.0.0.1:5000/event` | BBM, MBB | Where resource samples are posted |
 | `MONITOR_INTERVAL_S` | `1.0` | BBM, MBB | System sample period (CPU, memory, kernel tables) |
 | `MONITOR_FRR_INTERVAL_S` | `5.0` | BBM, MBB | FRR (vtysh) sample period; `0` turns it off |
-| `MBB_CYCLES` | `4` | MBB | Cycles of 4 batches (4 = 96 moves, 1 = 24) |
+| `MOVEMENT_CYCLES` | `4` | BBM, MBB | Cycles of 4 batches (4 = 96 moves, 1 = 24) |
 | `MBB_OVERLAP_S` | `0.5` | MBB | Minimum time the old cable stays up after the ARP |
 | `MBB_DWELL_S` | `2.0` | MBB | Wait after a batch before the checkpoint |
 | `ROAM_PATH` | `leaf2,leaf3,leaf4,leaf1,leaf3,leaf2,leaf4,leaf3,leaf1,leaf2` | robot_roaming | Leaves host11 visits, in order |
@@ -472,8 +472,8 @@ Set these in front of `pytest` with `sudo -E env NAME=value ... pytest ...`.
 | `TYPE2_VERIFY_TIMEOUT_S` | `45` | host11 type2 roaming | How long to wait for the observer to see the move |
 | `TYPE2_OUTPUT_DIR` | topotest log dir | host11 type2 roaming | Where results are written |
 
-BBM has no environment variables. Its `BREAK_S` (0.05 s), `DWELL_S` (2 s)
-and cycle count (4) are constants in `test_multiple_robot_movement.py`.
+MBB also accepts `MBB_CYCLES` for older commands. When both settings are
+present, `MOVEMENT_CYCLES` takes precedence.
 
 ## 9. Troubleshooting
 

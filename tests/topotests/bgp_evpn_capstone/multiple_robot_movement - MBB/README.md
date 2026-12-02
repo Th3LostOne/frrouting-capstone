@@ -59,12 +59,12 @@ This is a dual-attachment emulation for control-plane experiments. Only one bond
 The default workload matches the current BBM paths and robot identities. Four cycles give 16 batches and 96 planned movements. Each robot follows home → next leaf → third leaf → next leaf → home. After each batch's old links are removed, the test waits two seconds and records router state. Leaf4 stays outside the handoffs and observes remote MAC mappings.
 
 ```bash
-sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false MBB_CYCLES=4 \
+sudo -E env ENABLE_LIVE_ROUTE_GRAPH=false MOVEMENT_CYCLES=4 \
   MBB_OVERLAP_S=0.5 MBB_DWELL_S=2.0 pytest -s -q \
   "bgp_evpn_capstone/multiple_robot_movement - MBB/test_mbb_multiple_movement.py"
 ```
 
-For a short validation use `MBB_CYCLES=1`, giving 24 planned moves. To display the existing route chart, start the visualizer first and set `ENABLE_LIVE_ROUTE_GRAPH=true`. Its route-count plot receives the regular sampler updates. Open <http://localhost:5001/> for the topology, which shows both robot access links during verified overlap.
+For a short validation use `MOVEMENT_CYCLES=1`, giving 24 planned moves. To display the existing route chart, start the visualizer first and set `ENABLE_LIVE_ROUTE_GRAPH=true`. Its route-count plot receives the regular sampler updates. Open <http://localhost:5001/> for the topology, which shows both robot access links during verified overlap.
 
 The MBB ARP sender is preloaded and sends without waiting for an ARP reply. The current BBM test starts Scapy for each request and waits for replies. A comparison of event timings or achieved move rate must account for that difference. Record both the handoff model and actual offered load with your results.
 

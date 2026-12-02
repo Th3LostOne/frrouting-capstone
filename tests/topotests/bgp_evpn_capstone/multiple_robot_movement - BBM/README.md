@@ -20,8 +20,9 @@ the same test. To omit either feed, set its `ENABLE_LIVE_*_GRAPH` flag to `false
 
 The test uses the existing five-leaf, two-spine topology. Two robots start on each of
 `leaf1`, `leaf2`, and `leaf3`. Each follows the same pattern relative to its home
-leaf: home → next → third → next → home. Two cycles give eight batches and 48
-planned moves. Workers start each batch together, wait 50 ms after detaching
+leaf: home → next → third → next → home. Four cycles give 16 batches and 96
+planned moves. Set `MOVEMENT_CYCLES=8` in the command for 192 moves. Workers
+start each batch together, wait 50 ms after detaching
 each robot, attach it to the next leaf, and send one controlled ARP per robot.
 After the learning requests finish, the test waits two seconds before sampling
 the batch checkpoint. `leaf4` observes the remote MAC-to-VTEP mappings.
