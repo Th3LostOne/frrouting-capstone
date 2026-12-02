@@ -150,9 +150,9 @@ if __name__ == '__main__':
     # Print startup banner so users know where to open the UI.
     print("=========================================")
     print(" EVPN Visualizer starting on port 5000")
-    print(" Topology:         http://localhost:5000/")
-    print(" EVPN routes:      http://localhost:5000/route-chart")
-    print(" Switch resources: http://localhost:5000/resource-chart")
+    print(" Topology:         http://localhost:5001/")
+    print(" EVPN routes:      http://localhost:5001/route-chart")
+    print(" Switch resources: http://localhost:5001/resource-chart")
     print("=========================================")
 
     # Start the Socket.IO development server.
