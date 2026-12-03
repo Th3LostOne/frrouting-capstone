@@ -1,0 +1,9 @@
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: eth-spine1@if6: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000\    link/ether f2:1e:78:4a:54:9c brd ff:ff:ff:ff:ff:ff link-netnsid 0
+3: eth-spine2@if11: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000\    link/ether c6:25:05:aa:be:e5 brd ff:ff:ff:ff:ff:ff link-netnsid 1
+4: eth-controller@if20: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br2000 state UP mode DEFAULT group default qlen 1000\    link/ether ea:95:67:22:33:4b brd ff:ff:ff:ff:ff:ff link-netnsid 2
+5: VRF500: <NOARP,MASTER,UP,LOWER_UP> mtu 65575 qdisc noqueue state UP mode DEFAULT group default qlen 1000\    link/ether 62:e5:3a:8b:34:05 brd ff:ff:ff:ff:ff:ff
+6: br500: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master VRF500 state UP mode DEFAULT group default qlen 1000\    link/ether d2:05:4e:a2:88:54 brd ff:ff:ff:ff:ff:ff
+7: vni500: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br500 state UNKNOWN mode DEFAULT group default qlen 1000\    link/ether d2:05:4e:a2:88:54 brd ff:ff:ff:ff:ff:ff
+8: br2000: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master VRF500 state UP mode DEFAULT group default qlen 1000\    link/ether 00:00:5e:00:01:01 brd ff:ff:ff:ff:ff:ff
+9: vni2000: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br2000 state UNKNOWN mode DEFAULT group default qlen 1000\    link/ether 8e:88:25:9d:83:a3 brd ff:ff:ff:ff:ff:ff
