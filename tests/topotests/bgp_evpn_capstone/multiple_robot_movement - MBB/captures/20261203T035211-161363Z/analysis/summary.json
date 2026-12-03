@@ -1,0 +1,4972 @@
+{
+  "moves_planned": 96,
+  "moves_completed": 96,
+  "batch_mappings_correct": 96,
+  "mobility_success_rate": 1.0,
+  "final_mappings_correct": 6,
+  "final_mappings": {
+    "host11": {
+      "actual_leaf": "leaf1",
+      "expected_vtep": "10.0.0.1",
+      "observed_vtep": "10.0.0.1",
+      "correct": true
+    },
+    "host12": {
+      "actual_leaf": "leaf1",
+      "expected_vtep": "10.0.0.1",
+      "observed_vtep": "10.0.0.1",
+      "correct": true
+    },
+    "host21": {
+      "actual_leaf": "leaf2",
+      "expected_vtep": "10.0.0.2",
+      "observed_vtep": "10.0.0.2",
+      "correct": true
+    },
+    "host22": {
+      "actual_leaf": "leaf2",
+      "expected_vtep": "10.0.0.2",
+      "observed_vtep": "10.0.0.2",
+      "correct": true
+    },
+    "host31": {
+      "actual_leaf": "leaf3",
+      "expected_vtep": "10.0.0.3",
+      "observed_vtep": "10.0.0.3",
+      "correct": true
+    },
+    "host32": {
+      "actual_leaf": "leaf3",
+      "expected_vtep": "10.0.0.3",
+      "observed_vtep": "10.0.0.3",
+      "correct": true
+    }
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "launch_spread_ms": 4.953,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 2,
+      "launch_spread_ms": 12.663,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 3,
+      "launch_spread_ms": 2.916,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 4,
+      "launch_spread_ms": 1.059,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 5,
+      "launch_spread_ms": 8.154,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 6,
+      "launch_spread_ms": 2.224,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 7,
+      "launch_spread_ms": 7.081,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "launch_spread_ms": 10.993,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 9,
+      "launch_spread_ms": 5.051,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 10,
+      "launch_spread_ms": 23.633,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 11,
+      "launch_spread_ms": 14.482,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 12,
+      "launch_spread_ms": 12.695,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 13,
+      "launch_spread_ms": 18.004,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 14,
+      "launch_spread_ms": 16.346,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 15,
+      "launch_spread_ms": 13.361,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "batch": 16,
+      "launch_spread_ms": 22.756,
+      "completed": 6,
+      "correct": 6,
+      "mappings": {
+        "host11": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host12": {
+          "actual_leaf": "leaf1",
+          "expected_vtep": "10.0.0.1",
+          "observed_vtep": "10.0.0.1",
+          "correct": true
+        },
+        "host21": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host22": {
+          "actual_leaf": "leaf2",
+          "expected_vtep": "10.0.0.2",
+          "observed_vtep": "10.0.0.2",
+          "correct": true
+        },
+        "host31": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        },
+        "host32": {
+          "actual_leaf": "leaf3",
+          "expected_vtep": "10.0.0.3",
+          "observed_vtep": "10.0.0.3",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "origin_nlri_estimate": {
+    "advertise MAC-only": 96,
+    "withdraw MAC-only": 96,
+    "withdraw MAC/IP": 96,
+    "advertise MAC/IP": 96
+  },
+  "wire_nlri_counts": {
+    "spine1": {
+      "in advertise MAC-only": 480,
+      "out advertise MAC-only": 480,
+      "in withdraw MAC-only": 480,
+      "in withdraw MAC/IP": 472,
+      "out withdraw MAC-only": 480,
+      "out withdraw MAC/IP": 470,
+      "in advertise MAC/IP": 472,
+      "out advertise MAC/IP": 470
+    },
+    "spine2": {
+      "in advertise MAC-only": 480,
+      "out advertise MAC-only": 480,
+      "in withdraw MAC-only": 480,
+      "in withdraw MAC/IP": 472,
+      "out withdraw MAC-only": 480,
+      "out withdraw MAC/IP": 470,
+      "in advertise MAC/IP": 472,
+      "out advertise MAC/IP": 470
+    }
+  },
+  "evpn_route_counts": {
+    "before": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-1": {
+      "leaf1": 19,
+      "leaf2": 19,
+      "leaf3": 19,
+      "leaf4": 19,
+      "leaf5": 19,
+      "spine1": 19,
+      "spine2": 19
+    },
+    "batch-2": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-3": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-4": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-5": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-6": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-7": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-8": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-9": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-10": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-11": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-12": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-13": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-14": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-15": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "batch-16": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    },
+    "after": {
+      "leaf1": 25,
+      "leaf2": 25,
+      "leaf3": 25,
+      "leaf4": 25,
+      "leaf5": 25,
+      "spine1": 25,
+      "spine2": 25
+    }
+  },
+  "dad": {
+    "events": [
+      {
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:37 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:32 detected as duplicate during local update, last VTEP 10.0.0.3"
+      },
+      {
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:37 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:31 detected as duplicate during local update, last VTEP 10.0.0.3"
+      },
+      {
+        "leaf": "leaf1",
+        "robot": "host21",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:55 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:21 detected as duplicate during local update, last VTEP 10.0.0.3"
+      },
+      {
+        "leaf": "leaf1",
+        "robot": "host22",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:55 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:22 detected as duplicate during local update, last VTEP 10.0.0.3"
+      },
+      {
+        "leaf": "leaf1",
+        "robot": "host12",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:53:03 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:12 detected as duplicate during local update, last VTEP 10.0.0.2"
+      },
+      {
+        "leaf": "leaf1",
+        "robot": "host11",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:53:03 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:11 detected as duplicate during local update, last VTEP 10.0.0.2"
+      },
+      {
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:37 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:11 detected as duplicate during local update, last VTEP 10.0.0.1"
+      },
+      {
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:37 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:12 detected as duplicate during local update, last VTEP 10.0.0.1"
+      },
+      {
+        "leaf": "leaf2",
+        "robot": "host32",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:55 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:32 detected as duplicate during local update, last VTEP 10.0.0.1"
+      },
+      {
+        "leaf": "leaf2",
+        "robot": "host31",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:55 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:31 detected as duplicate during local update, last VTEP 10.0.0.1"
+      },
+      {
+        "leaf": "leaf2",
+        "robot": "host21",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:53:03 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:21 detected as duplicate during local update, last VTEP 10.0.0.3"
+      },
+      {
+        "leaf": "leaf2",
+        "robot": "host22",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:53:03 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:22 detected as duplicate during local update, last VTEP 10.0.0.3"
+      },
+      {
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:37 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:22 detected as duplicate during local update, last VTEP 10.0.0.2"
+      },
+      {
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:37 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:21 detected as duplicate during local update, last VTEP 10.0.0.2"
+      },
+      {
+        "leaf": "leaf3",
+        "robot": "host11",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:55 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:11 detected as duplicate during local update, last VTEP 10.0.0.2"
+      },
+      {
+        "leaf": "leaf3",
+        "robot": "host12",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:52:55 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:12 detected as duplicate during local update, last VTEP 10.0.0.2"
+      },
+      {
+        "leaf": "leaf3",
+        "robot": "host31",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:53:03 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:31 detected as duplicate during local update, last VTEP 10.0.0.1"
+      },
+      {
+        "leaf": "leaf3",
+        "robot": "host32",
+        "freeze_configured": false,
+        "log": "2026/12/03 03:53:03 ZEBRA: [JAMJG-9M2ZR][EC 4043309183] VNI 1000: MAC 00:00:00:00:00:32 detected as duplicate during local update, last VTEP 10.0.0.1"
+      }
+    ],
+    "duplicate_samples": [
+      {
+        "checkpoint": "batch-5",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-5",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-5",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-5",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-5",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-5",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-6",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-6",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-6",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-6",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-6",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-6",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-7",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-7",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-7",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-7",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-7",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-7",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-8",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-8",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-8",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-8",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-8",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-8",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-9",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-9",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-9",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-9",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-9",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-9",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf1",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf1",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf2",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf2",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf3",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf3",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-10",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf1",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf1",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf2",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf2",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf3",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf3",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-11",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf1",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf1",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf1",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf1",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf2",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf2",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf2",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf2",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf3",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf3",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf3",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-12",
+        "leaf": "leaf3",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf1",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf1",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf1",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf1",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf2",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf2",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf2",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf2",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf3",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf3",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf3",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-13",
+        "leaf": "leaf3",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf1",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf1",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf1",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf1",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf2",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf2",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf2",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf2",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf3",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf3",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf3",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-14",
+        "leaf": "leaf3",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf1",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf1",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf1",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf1",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf2",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf2",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf2",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf2",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf3",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf3",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf3",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-15",
+        "leaf": "leaf3",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf1",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf1",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf1",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf1",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf2",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf2",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf2",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf2",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf3",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf3",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf3",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "batch-16",
+        "leaf": "leaf3",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf1",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf1",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf1",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf1",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf1",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf1",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf2",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf2",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf2",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf2",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf2",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf2",
+        "robot": "host32",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf3",
+        "robot": "host11",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf3",
+        "robot": "host12",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf3",
+        "robot": "host21",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf3",
+        "robot": "host22",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf3",
+        "robot": "host31",
+        "freeze_configured": false
+      },
+      {
+        "checkpoint": "after",
+        "leaf": "leaf3",
+        "robot": "host32",
+        "freeze_configured": false
+      }
+    ],
+    "missing_zebra_logs": []
+  },
+  "bgp_sessions": {
+    "spine1/eth-leaf1": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    },
+    "spine1/eth-leaf2": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    },
+    "spine1/eth-leaf3": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    },
+    "spine1/eth-leaf4": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    },
+    "spine1/eth-leaf5": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    },
+    "spine2/eth-leaf1": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    },
+    "spine2/eth-leaf2": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    },
+    "spine2/eth-leaf3": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    },
+    "spine2/eth-leaf4": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    },
+    "spine2/eth-leaf5": {
+      "down_checkpoints": [],
+      "missing_checkpoints": [],
+      "drops": 0,
+      "establishments": 0,
+      "counter_reset": false
+    }
+  },
+  "capture_errors": {},
+  "learning_errors": [],
+  "robots": {
+    "host11": {
+      "moves_completed": 16,
+      "correct_mappings": 16,
+      "origin_nlri_estimate": {
+        "advertise MAC-only": 16,
+        "withdraw MAC-only": 16,
+        "withdraw MAC/IP": 16,
+        "advertise MAC/IP": 16
+      },
+      "sequence_observations": [
+        {
+          "batch": 1,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 1
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.11",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.11",
+          "value": 1
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 3
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.11",
+          "value": 3
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 4
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.11",
+          "value": 4
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 5
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.11",
+          "value": 5
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 6
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.11",
+          "value": 6
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 7
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.11",
+          "value": 7
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 8
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.11",
+          "value": 8
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 9
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.11",
+          "value": 9
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 10
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.11",
+          "value": 10
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 11
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.11",
+          "value": 11
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 12
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.11",
+          "value": 12
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 13
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.11",
+          "value": 13
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 14
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.11",
+          "value": 14
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 15
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.11",
+          "value": 15
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 16
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.11",
+          "value": 16
+        }
+      ]
+    },
+    "host12": {
+      "moves_completed": 16,
+      "correct_mappings": 16,
+      "origin_nlri_estimate": {
+        "advertise MAC-only": 16,
+        "withdraw MAC-only": 16,
+        "withdraw MAC/IP": 16,
+        "advertise MAC/IP": 16
+      },
+      "sequence_observations": [
+        {
+          "batch": 1,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 1
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.12",
+          "value": 1
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.12",
+          "value": 2
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 3
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.12",
+          "value": 3
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 4
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.12",
+          "value": 4
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 5
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.12",
+          "value": 5
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 6
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.12",
+          "value": 6
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 7
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.12",
+          "value": 7
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 8
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.12",
+          "value": 8
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 9
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.12",
+          "value": 9
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 10
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.12",
+          "value": 10
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 11
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.12",
+          "value": 11
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 12
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.12",
+          "value": 12
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 13
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.12",
+          "value": 13
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 14
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.12",
+          "value": 14
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 15
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.12",
+          "value": 15
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 16
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.12",
+          "value": 16
+        }
+      ]
+    },
+    "host21": {
+      "moves_completed": 16,
+      "correct_mappings": 16,
+      "origin_nlri_estimate": {
+        "advertise MAC-only": 16,
+        "withdraw MAC-only": 16,
+        "withdraw MAC/IP": 16,
+        "advertise MAC/IP": 16
+      },
+      "sequence_observations": [
+        {
+          "batch": 1,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 1
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.21",
+          "value": 1
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.21",
+          "value": 2
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 3
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.21",
+          "value": 3
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 4
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.21",
+          "value": 4
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 5
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.21",
+          "value": 5
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 6
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.21",
+          "value": 6
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 7
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.21",
+          "value": 7
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 8
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.21",
+          "value": 8
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 9
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.21",
+          "value": 9
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 10
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.21",
+          "value": 10
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 11
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.21",
+          "value": 11
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 12
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.21",
+          "value": 12
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 13
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.21",
+          "value": 13
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 14
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.21",
+          "value": 14
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 15
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.21",
+          "value": 15
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 16
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.21",
+          "value": 16
+        }
+      ]
+    },
+    "host22": {
+      "moves_completed": 16,
+      "correct_mappings": 16,
+      "origin_nlri_estimate": {
+        "advertise MAC-only": 16,
+        "withdraw MAC-only": 16,
+        "withdraw MAC/IP": 16,
+        "advertise MAC/IP": 16
+      },
+      "sequence_observations": [
+        {
+          "batch": 1,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 1
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.22",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.22",
+          "value": 1
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 3
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.22",
+          "value": 3
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 4
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.22",
+          "value": 4
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 5
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.22",
+          "value": 5
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 6
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.22",
+          "value": 6
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 7
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.22",
+          "value": 7
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 8
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.22",
+          "value": 8
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 9
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.22",
+          "value": 9
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 10
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.22",
+          "value": 10
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 11
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.22",
+          "value": 11
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 12
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.22",
+          "value": 12
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 13
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.22",
+          "value": 13
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 14
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.22",
+          "value": 14
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 15
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.22",
+          "value": 15
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 16
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.22",
+          "value": 16
+        }
+      ]
+    },
+    "host31": {
+      "moves_completed": 16,
+      "correct_mappings": 16,
+      "origin_nlri_estimate": {
+        "advertise MAC-only": 16,
+        "withdraw MAC-only": 16,
+        "withdraw MAC/IP": 16,
+        "advertise MAC/IP": 16
+      },
+      "sequence_observations": [
+        {
+          "batch": 1,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 1
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.31",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.31",
+          "value": 1
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 3
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.31",
+          "value": 3
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 4
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.31",
+          "value": 4
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 5
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.31",
+          "value": 5
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 6
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.31",
+          "value": 6
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 7
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.31",
+          "value": 7
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 8
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.31",
+          "value": 8
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 9
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.31",
+          "value": 9
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 10
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.31",
+          "value": 10
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 11
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.31",
+          "value": 11
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 12
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.31",
+          "value": 12
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 13
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.31",
+          "value": 13
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 14
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.31",
+          "value": 14
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 15
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.31",
+          "value": 15
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 16
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.31",
+          "value": 16
+        }
+      ]
+    },
+    "host32": {
+      "moves_completed": 16,
+      "correct_mappings": 16,
+      "origin_nlri_estimate": {
+        "advertise MAC-only": 16,
+        "withdraw MAC-only": 16,
+        "withdraw MAC/IP": 16,
+        "advertise MAC/IP": 16
+      },
+      "sequence_observations": [
+        {
+          "batch": 1,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 1
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.32",
+          "value": 2
+        },
+        {
+          "batch": 2,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.32",
+          "value": 1
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 3
+        },
+        {
+          "batch": 3,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.32",
+          "value": 3
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 4
+        },
+        {
+          "batch": 4,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.32",
+          "value": 4
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 5
+        },
+        {
+          "batch": 5,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.32",
+          "value": 5
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 6
+        },
+        {
+          "batch": 6,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.32",
+          "value": 6
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 7
+        },
+        {
+          "batch": 7,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.32",
+          "value": 7
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 8
+        },
+        {
+          "batch": 8,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.32",
+          "value": 8
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 9
+        },
+        {
+          "batch": 9,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.32",
+          "value": 9
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 10
+        },
+        {
+          "batch": 10,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.32",
+          "value": 10
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 11
+        },
+        {
+          "batch": 11,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.32",
+          "value": 11
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 12
+        },
+        {
+          "batch": 12,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.32",
+          "value": 12
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 13
+        },
+        {
+          "batch": 13,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.32",
+          "value": 13
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "",
+          "value": 14
+        },
+        {
+          "batch": 14,
+          "leaf": "leaf2",
+          "rd": "10.0.0.2:1000",
+          "ip": "45.0.0.32",
+          "value": 14
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "",
+          "value": 15
+        },
+        {
+          "batch": 15,
+          "leaf": "leaf1",
+          "rd": "10.0.0.1:1000",
+          "ip": "45.0.0.32",
+          "value": 15
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "",
+          "value": 16
+        },
+        {
+          "batch": 16,
+          "leaf": "leaf3",
+          "rd": "10.0.0.3:1000",
+          "ip": "45.0.0.32",
+          "value": 16
+        }
+      ]
+    }
+  },
+  "mbb": {
+    "valid_overlaps": 96,
+    "new_leaf_arp_before_break": 96,
+    "new_advert_before_break": 96,
+    "arp_capture_errors": {},
+    "observer_samples": 459,
+    "observer_errors": 0,
+    "moves": [
+      {
+        "batch": 1,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 681.75,
+        "hold_after_arp_ms": 633.485,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "97",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 1,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 673.972,
+        "hold_after_arp_ms": 637.3,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "68",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 1,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 665.016,
+        "hold_after_arp_ms": 634.146,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "31",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 1,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 671.155,
+        "hold_after_arp_ms": 614.868,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "60",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 1,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 638.444,
+        "hold_after_arp_ms": 594.534,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "87",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 1,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 675.428,
+        "hold_after_arp_ms": 645.586,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "49",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 2,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 590.533,
+        "hold_after_arp_ms": 553.347,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "89",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 2,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 749.488,
+        "hold_after_arp_ms": 692.245,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "135",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 2,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 704.132,
+        "hold_after_arp_ms": 623.387,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "124",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 2,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 612.751,
+        "hold_after_arp_ms": 548.134,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "116",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 2,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 715.627,
+        "hold_after_arp_ms": 658.018,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "135",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 2,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 745.985,
+        "hold_after_arp_ms": 681.827,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "143",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": true,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 3,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 639.963,
+        "hold_after_arp_ms": 589.242,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "175",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 3,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 3,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 595.533,
+        "hold_after_arp_ms": 575.983,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "161",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 3,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 627.154,
+        "hold_after_arp_ms": 585.584,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "173",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 3,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 651.584,
+        "hold_after_arp_ms": 623.681,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "159",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 3,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 629.999,
+        "hold_after_arp_ms": 604.926,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "193",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 3,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 605.444,
+        "hold_after_arp_ms": 575.425,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "207",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 4,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 702.162,
+        "hold_after_arp_ms": 599.402,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "221",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 4,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 775.027,
+        "hold_after_arp_ms": 691.23,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "235",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 4,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 714.354,
+        "hold_after_arp_ms": 663.615,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "251",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 4,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 700.913,
+        "hold_after_arp_ms": 655.788,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "237",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 4,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 693.758,
+        "hold_after_arp_ms": 667.932,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "235",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 4,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 691.385,
+        "hold_after_arp_ms": 654.1,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "249",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 5,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 672.131,
+        "hold_after_arp_ms": 598.502,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "297",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 5,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 619.774,
+        "hold_after_arp_ms": 571.805,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "319",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 5,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 651.392,
+        "hold_after_arp_ms": 600.24,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "287",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 5,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 620.902,
+        "hold_after_arp_ms": 584.41,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "309",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 5,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 610.312,
+        "hold_after_arp_ms": 579.422,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "281",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 5,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 621.996,
+        "hold_after_arp_ms": 575.127,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "295",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 6,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 790.099,
+        "hold_after_arp_ms": 697.092,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "331",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 6,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 756.725,
+        "hold_after_arp_ms": 690.126,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "353",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 6,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 740.174,
+        "hold_after_arp_ms": 671.084,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "373",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 6,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 742.296,
+        "hold_after_arp_ms": 651.229,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "387",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 6,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 773.339,
+        "hold_after_arp_ms": 690.883,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "363",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 6,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 759.386,
+        "hold_after_arp_ms": 669.614,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "341",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 7,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 932.725,
+        "hold_after_arp_ms": 888.222,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "409",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 7,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 987.544,
+        "hold_after_arp_ms": 925.713,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "423",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 6,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 7,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 962.844,
+        "hold_after_arp_ms": 899.707,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "399",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 7,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 964.585,
+        "hold_after_arp_ms": 894.445,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "429",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 6,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 7,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 603.472,
+        "hold_after_arp_ms": 544.853,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "401",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 7,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 907.879,
+        "hold_after_arp_ms": 823.975,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "439",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 8,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 586.534,
+        "hold_after_arp_ms": 541.739,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "461",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 8,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 596.096,
+        "hold_after_arp_ms": 562.731,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "475",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 8,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 642.602,
+        "hold_after_arp_ms": 602.353,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "507",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 8,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 654.012,
+        "hold_after_arp_ms": 611.175,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "485",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 8,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 641.737,
+        "hold_after_arp_ms": 593.392,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "481",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 8,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 619.818,
+        "hold_after_arp_ms": 586.655,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "459",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 9,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 675.081,
+        "hold_after_arp_ms": 596.779,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "551",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 9,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 583.597,
+        "hold_after_arp_ms": 541.817,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "521",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 9,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 646.37,
+        "hold_after_arp_ms": 593.581,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "541",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 9,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 618.119,
+        "hold_after_arp_ms": 536.027,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "519",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 9,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 649.577,
+        "hold_after_arp_ms": 575.504,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "567",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 9,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 601.719,
+        "hold_after_arp_ms": 543.802,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "529",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 10,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 1628.46,
+        "hold_after_arp_ms": 1439.086,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "571",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 2,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 10,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 1350.58,
+        "hold_after_arp_ms": 1170.352,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "593",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 2,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 10,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 1441.92,
+        "hold_after_arp_ms": 1342.571,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "597",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 3,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 10,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 1233.658,
+        "hold_after_arp_ms": 991.57,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "619",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 2,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 10,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 1224.694,
+        "hold_after_arp_ms": 980.825,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "627",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 3,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 10,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 1665.309,
+        "hold_after_arp_ms": 1576.319,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "581",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 2,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 11,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 661.416,
+        "hold_after_arp_ms": 625.25,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "679",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 11,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 628.849,
+        "hold_after_arp_ms": 573.827,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "649",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 11,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 649.178,
+        "hold_after_arp_ms": 625.352,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "653",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 11,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 589.235,
+        "hold_after_arp_ms": 566.767,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "639",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 11,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 654.618,
+        "hold_after_arp_ms": 630.624,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "687",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 11,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 590.15,
+        "hold_after_arp_ms": 546.317,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "641",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 12,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 731.643,
+        "hold_after_arp_ms": 637.496,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "715",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 12,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 576.128,
+        "hold_after_arp_ms": 548.429,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "701",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 12,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 687.614,
+        "hold_after_arp_ms": 639.678,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "747",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 12,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 730.593,
+        "hold_after_arp_ms": 674.269,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "725",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 12,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 720.332,
+        "hold_after_arp_ms": 636.134,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "721",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 12,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 658.623,
+        "hold_after_arp_ms": 611.475,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "699",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 13,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 792.401,
+        "hold_after_arp_ms": 760.756,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "799",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 13,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 709.99,
+        "hold_after_arp_ms": 673.974,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "769",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 13,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 789.644,
+        "hold_after_arp_ms": 752.672,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "789",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 13,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 825.837,
+        "hold_after_arp_ms": 742.638,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "759",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 13,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 615.649,
+        "hold_after_arp_ms": 577.466,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "761",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 13,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 797.055,
+        "hold_after_arp_ms": 759.504,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "791",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 14,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 570.804,
+        "hold_after_arp_ms": 537.583,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "811",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 14,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 651.559,
+        "hold_after_arp_ms": 606.469,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "833",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 14,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 647.375,
+        "hold_after_arp_ms": 614.319,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "843",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 14,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 593.919,
+        "hold_after_arp_ms": 551.167,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "821",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 14,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 658.154,
+        "hold_after_arp_ms": 620.923,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "853",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 14,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 660.364,
+        "hold_after_arp_ms": 615.412,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "867",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 15,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 671.686,
+        "hold_after_arp_ms": 628.593,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "911",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 15,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 658.194,
+        "hold_after_arp_ms": 549.127,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "881",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 15,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 692.304,
+        "hold_after_arp_ms": 645.642,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "901",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 15,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 690.456,
+        "hold_after_arp_ms": 649.743,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "871",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 15,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 695.314,
+        "hold_after_arp_ms": 652.59,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "927",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 15,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 676.991,
+        "hold_after_arp_ms": 627.855,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "897",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 16,
+        "robot": "host11",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 610.375,
+        "hold_after_arp_ms": 571.835,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "987",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 16,
+        "robot": "host12",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 658.423,
+        "hold_after_arp_ms": 587.851,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "957",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 16,
+        "robot": "host21",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 573.917,
+        "hold_after_arp_ms": 532.686,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "941",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 16,
+        "robot": "host22",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 627.835,
+        "hold_after_arp_ms": 587.616,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "979",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 16,
+        "robot": "host31",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 669.291,
+        "hold_after_arp_ms": 586.403,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "953",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 5,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      },
+      {
+        "batch": 16,
+        "robot": "host32",
+        "status": "completed",
+        "mbb_order_verified": true,
+        "physical_overlap_ms": 597.291,
+        "hold_after_arp_ms": 551.063,
+        "new_leaf_arp_before_break": true,
+        "arp_frames": "931",
+        "new_leaf_advert_before_break": true,
+        "old_leaf_withdraw_before_break": false,
+        "new_vtep_samples_during_overlap": 4,
+        "unusable_mapping_samples_during_overlap": 0,
+        "observer_error_samples": 0
+      }
+    ]
+  }
+}

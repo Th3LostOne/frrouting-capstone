@@ -1,0 +1,942 @@
+{"unix_time": 1796318033.8827932, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318033.9508967, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318034.0528631, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318034.0530605, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318034.0531332, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318034.0532372, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318034.0533307, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318034.1912413, "line": "45.0.0.21 dev br1000 lladdr 00:00:00:00:00:21 STALE"}
+{"unix_time": 1796318034.3039062, "line": "45.0.0.22 dev br1000 lladdr 00:00:00:00:00:22 STALE"}
+{"unix_time": 1796318034.3540728, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318034.3542542, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318034.3552723, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318034.3559287, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318034.356128, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318034.3574135, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318034.397277, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318035.212256, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318035.2254379, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318035.2282343, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318035.232687, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318035.5590072, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318035.6382844, "line": "dev eth-host22 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318035.6536415, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318035.6717386, "line": "dev eth-host21 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318035.6861675, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.6865265, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318035.6874688, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.6875908, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318035.6877842, "line": "dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.6883914, "line": "dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.688691, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.689049, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318035.7593403, "line": "dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.759659, "line": "dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.7604382, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.7607563, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318035.8198438, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318035.8220444, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318035.8225365, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318035.8228457, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318035.8233113, "line": "45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318035.8236308, "line": "Deleted 45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318035.8239357, "line": "45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318035.8241537, "line": "Deleted 45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318035.8244736, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318035.825271, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318035.8262784, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.8273873, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.8277059, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.827877, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318035.828101, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318035.8282306, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318035.828421, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.8286262, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.828821, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318035.829144, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318036.1658568, "line": "Deleted ff02::16 dev eth-host32 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318036.208374, "line": "Deleted dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318036.2088947, "line": "Deleted dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318036.2567284, "line": "Deleted ff02::16 dev eth-host31 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318036.2696655, "line": "Deleted dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318036.272987, "line": "Deleted dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318038.6053967, "line": "dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318038.6379044, "line": "dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318038.7891204, "line": "dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318038.7928803, "line": "dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318039.1083932, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318039.1277514, "line": "45.0.0.22 dev br1000 lladdr 00:00:00:00:00:22 STALE"}
+{"unix_time": 1796318039.2102573, "line": "dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.226297, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.2427008, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318039.2489026, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318039.256143, "line": "dev eth-host12 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318039.2683597, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.2700458, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318039.2703, "line": "dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.2838147, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.287616, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318039.2880733, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318039.2884731, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.2887785, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.289328, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.2899299, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318039.290377, "line": "dev eth-host11 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318039.2908387, "line": "45.0.0.21 dev br1000 lladdr 00:00:00:00:00:21 STALE"}
+{"unix_time": 1796318039.290979, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318039.2911396, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318039.3221738, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.3223221, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318039.3755107, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318039.3757668, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.375938, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.3762796, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318039.3767376, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318039.661386, "line": "Deleted ff02::1:ff1e:f1cd dev eth-host22 lladdr 33:33:ff:1e:f1:cd NOARP"}
+{"unix_time": 1796318039.6615672, "line": "Deleted ff02::16 dev eth-host22 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318039.6686108, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318039.6688988, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318039.8958156, "line": "Deleted ff02::1:ff32:5bc9 dev eth-host21 lladdr 33:33:ff:32:5b:c9 NOARP"}
+{"unix_time": 1796318039.903145, "line": "Deleted ff02::16 dev eth-host21 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318039.95873, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318039.958977, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318042.2408988, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318042.2433217, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318042.2462656, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318042.2526798, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318042.3042715, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318042.3131902, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318042.3139336, "line": "dev eth-host22 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318042.3188636, "line": "dev eth-host21 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318042.4006114, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.4009025, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318042.401558, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.4019318, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318042.4021196, "line": "dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.4022567, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318042.4024494, "line": "dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.4025693, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318042.5056043, "line": "45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318042.507939, "line": "Deleted 45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318042.5100794, "line": "45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318042.5139651, "line": "Deleted 45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318042.5148182, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318042.516205, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318042.5178883, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318042.518484, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318042.5562534, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318042.5666342, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318042.5716944, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.5860555, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.5861433, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.587852, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318042.6045513, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318042.6106617, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318042.6231813, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.624179, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.6316967, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.6473544, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318042.6557007, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318042.664934, "line": "45.0.0.22 dev br1000 lladdr 00:00:00:00:00:22 STALE"}
+{"unix_time": 1796318042.6834433, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318042.6913934, "line": "45.0.0.21 dev br1000 lladdr 00:00:00:00:00:21 STALE"}
+{"unix_time": 1796318042.7532525, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318042.7533996, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.753649, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.7538288, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.7547116, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318042.8143046, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318042.8146844, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.8155708, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.815838, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318042.8165023, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318043.1808367, "line": "Deleted ff02::16 dev eth-host11 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318043.1842148, "line": "Deleted ff02::1:ff7c:b1e dev eth-host11 lladdr 33:33:ff:7c:0b:1e NOARP"}
+{"unix_time": 1796318043.2041707, "line": "Deleted dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318043.2044303, "line": "Deleted dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318043.2329452, "line": "Deleted ff02::1:ffd6:a2b1 dev eth-host12 lladdr 33:33:ff:d6:a2:b1 NOARP"}
+{"unix_time": 1796318043.2333107, "line": "Deleted ff02::16 dev eth-host12 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318043.2525644, "line": "Deleted dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318043.2528625, "line": "Deleted dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318045.5303419, "line": "dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318045.5324986, "line": "dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318045.5455623, "line": "dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318045.546082, "line": "dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318045.560394, "line": "dev eth-host32 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318045.5831726, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318045.662421, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318045.6630583, "line": "dev eth-host31 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318045.6896482, "line": "dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.690066, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.690179, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318045.6903105, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.690476, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318045.7494879, "line": "dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.7533715, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.7546816, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318045.755399, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.7560363, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318045.7563381, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318045.7604258, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318045.7638528, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318045.764783, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318045.8525379, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318045.853009, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318045.8665009, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318045.876967, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318045.9110034, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318045.9156487, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318045.9159412, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.9211338, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.9262311, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.9274259, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318045.928297, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318045.9290278, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318045.9375024, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.9377139, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.9392147, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318045.9395862, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318045.9399278, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318045.983987, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318045.9920568, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318045.9941258, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318046.0565403, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318046.056674, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318046.0568273, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318046.0569441, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318046.0571136, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318046.1487107, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318046.1489518, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318046.149298, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318046.1494443, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318046.1496363, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318046.479203, "line": "Deleted ff02::1:ff32:5bc9 dev eth-host21 lladdr 33:33:ff:32:5b:c9 NOARP"}
+{"unix_time": 1796318046.4794388, "line": "Deleted ff02::16 dev eth-host21 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318046.4910629, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318046.4912362, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318046.6202383, "line": "Deleted ff02::1:ff1e:f1cd dev eth-host22 lladdr 33:33:ff:1e:f1:cd NOARP"}
+{"unix_time": 1796318046.6447363, "line": "Deleted ff02::16 dev eth-host22 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318046.6917968, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318046.6922987, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318049.0649645, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318049.067073, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318049.0845606, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318049.0880723, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318049.1092606, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318049.1468165, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318049.1536958, "line": "dev eth-host22 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318049.1595304, "line": "dev eth-host21 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318049.2162604, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.2187068, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318049.2189126, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.2190385, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318049.2191818, "line": "dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.2192981, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318049.2194264, "line": "dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.219541, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318049.3191547, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318049.323169, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318049.326377, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318049.3266773, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318049.3787465, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318049.3791168, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318049.3931193, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.3946054, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.3972158, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.3973901, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318049.404805, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318049.4058158, "line": "45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318049.4092295, "line": "Deleted 45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318049.421649, "line": "45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318049.4302912, "line": "Deleted 45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318049.4389234, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318049.4434502, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318049.4440238, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.4449682, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.4457161, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.449802, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318049.4668858, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318049.5375457, "line": "45.0.0.21 dev br1000 lladdr 00:00:00:00:00:21 STALE"}
+{"unix_time": 1796318049.540182, "line": "45.0.0.22 dev br1000 lladdr 00:00:00:00:00:22 STALE"}
+{"unix_time": 1796318049.5406446, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318049.5407958, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.541153, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.5422516, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.5442235, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318049.6000981, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318049.6013412, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.6026084, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.6029217, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318049.6030667, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318050.0236874, "line": "Deleted ff02::1:fff7:9c82 dev eth-host31 lladdr 33:33:ff:f7:9c:82 NOARP"}
+{"unix_time": 1796318050.0250008, "line": "Deleted ff02::16 dev eth-host31 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318050.0385776, "line": "Deleted dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318050.0389442, "line": "Deleted dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318050.0990207, "line": "Deleted ff02::1:ff8a:971d dev eth-host32 lladdr 33:33:ff:8a:97:1d NOARP"}
+{"unix_time": 1796318050.100669, "line": "Deleted ff02::16 dev eth-host32 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318050.108026, "line": "Deleted dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318050.1082692, "line": "Deleted dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318052.3383942, "line": "dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318052.3431585, "line": "dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318052.3484385, "line": "dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318052.3503253, "line": "dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318052.369049, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318052.3745642, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318052.379703, "line": "dev eth-host11 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318052.3837876, "line": "dev eth-host12 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318052.4865887, "line": "dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.4872243, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.4874985, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318052.4877446, "line": "dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.4879856, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.4881456, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318052.4883935, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.48857, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318052.4890234, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.4891305, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318052.5923314, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318052.5925922, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318052.5929458, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318052.5934389, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318052.5971158, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318052.5974312, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318052.5978136, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318052.608771, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318052.6467516, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318052.6491446, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318052.6685948, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.6688662, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.6692476, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.669652, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318052.6701148, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318052.6705086, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318052.6708086, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.671103, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.6732614, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.6824775, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318052.7832515, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318052.8008556, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318052.804231, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318052.8175492, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318052.8368325, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318052.837357, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.8376648, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.8380272, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.838311, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318052.9242492, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318052.9250424, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.9254155, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.9256208, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318052.925878, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318053.2370255, "line": "Deleted ff02::1:ff1e:f1cd dev eth-host22 lladdr 33:33:ff:1e:f1:cd NOARP"}
+{"unix_time": 1796318053.2371676, "line": "Deleted ff02::16 dev eth-host22 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318053.2426085, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318053.2435095, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318053.2910883, "line": "Deleted ff02::1:ff32:5bc9 dev eth-host21 lladdr 33:33:ff:32:5b:c9 NOARP"}
+{"unix_time": 1796318053.2952383, "line": "Deleted ff02::16 dev eth-host21 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318053.3045723, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318053.3048968, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318055.5743182, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318055.5787547, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318055.586254, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318055.5908134, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318055.6141188, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318055.6154964, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318055.615986, "line": "dev eth-host21 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318055.625135, "line": "dev eth-host22 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318055.7273643, "line": "dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.7327518, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318055.73293, "line": "dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.733351, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318055.7379534, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.738598, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318055.7390175, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.739276, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318055.830774, "line": "45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318055.8310997, "line": "Deleted 45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318055.831358, "line": "45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318055.8448603, "line": "Deleted 45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318055.8479319, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318055.848829, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318055.8490295, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318055.8528595, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318055.8776872, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318055.885646, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318055.8875766, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.8929746, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.9028516, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.903114, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318055.9225955, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318055.9240024, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318055.924733, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.9317994, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.9424224, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318055.9494672, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318055.950525, "line": "45.0.0.21 dev br1000 lladdr 00:00:00:00:00:21 STALE"}
+{"unix_time": 1796318055.9680498, "line": "45.0.0.22 dev br1000 lladdr 00:00:00:00:00:22 STALE"}
+{"unix_time": 1796318055.9690819, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318055.9710515, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318056.0635529, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318056.0639298, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318056.0641115, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318056.0644128, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318056.0647073, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318056.1215694, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318056.1218746, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318056.1220627, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318056.1221902, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318056.122309, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318056.4521751, "line": "Deleted ff02::16 dev eth-host11 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318056.4524822, "line": "Deleted ff02::1:ff7c:b1e dev eth-host11 lladdr 33:33:ff:7c:0b:1e NOARP"}
+{"unix_time": 1796318056.46415, "line": "Deleted dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318056.4743915, "line": "Deleted dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318056.5175269, "line": "Deleted ff02::1:ffd6:a2b1 dev eth-host12 lladdr 33:33:ff:d6:a2:b1 NOARP"}
+{"unix_time": 1796318056.5231059, "line": "Deleted ff02::16 dev eth-host12 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318056.5425959, "line": "Deleted dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318056.5459678, "line": "Deleted dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318058.859119, "line": "dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318058.8636508, "line": "dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318058.8665004, "line": "dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318058.8688684, "line": "dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318058.9056256, "line": "dev eth-host32 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318058.9141972, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318058.9170005, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318058.9182422, "line": "dev eth-host31 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318059.0209744, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.0215585, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318059.0218496, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.0221853, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318059.022512, "line": "dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.023097, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.023312, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318059.023647, "line": "dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.0239482, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.024259, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318059.1263416, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318059.127465, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318059.1280081, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318059.1314638, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318059.1316814, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318059.1335304, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318059.1356921, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318059.1387503, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318059.1787453, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318059.179129, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318059.182035, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.1841962, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.1856372, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.1857297, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318059.186694, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318059.1883202, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318059.1916246, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.1924376, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.19461, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.1947575, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318059.2826726, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318059.3017893, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318059.3040445, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318059.3058796, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318059.3596344, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318059.3598313, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.3600085, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.3601835, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.3603559, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318059.3605127, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318059.3606398, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.3607502, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.3608675, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318059.361037, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318059.8563457, "line": "Deleted ff02::1:ff32:5bc9 dev eth-host21 lladdr 33:33:ff:32:5b:c9 NOARP"}
+{"unix_time": 1796318059.8621998, "line": "Deleted ff02::16 dev eth-host21 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318059.910656, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318059.9166248, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318059.970794, "line": "Deleted ff02::1:ff1e:f1cd dev eth-host22 lladdr 33:33:ff:1e:f1:cd NOARP"}
+{"unix_time": 1796318059.973188, "line": "Deleted ff02::16 dev eth-host22 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318060.0106273, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318060.0110521, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318062.2575526, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318062.2703443, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318062.2746508, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318062.2783303, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318062.3282375, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318062.3409152, "line": "dev eth-host21 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318062.3419502, "line": "dev eth-host22 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318062.3575842, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318062.405344, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.4055068, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318062.405654, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.4058137, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318062.4062324, "line": "dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.4065595, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318062.4717395, "line": "dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.4749122, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318062.475386, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318062.4755545, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318062.4758594, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318062.4760253, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318062.476157, "line": "45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318062.4762933, "line": "Deleted 45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318062.476446, "line": "45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318062.476758, "line": "Deleted 45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318062.5227077, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318062.5231905, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318062.5234883, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.523863, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.5243115, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.5276904, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318062.527994, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318062.5281327, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318062.5282698, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.5299866, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.530288, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.5386431, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318062.5994642, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318062.610581, "line": "45.0.0.21 dev br1000 lladdr 00:00:00:00:00:21 STALE"}
+{"unix_time": 1796318062.614787, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318062.6187403, "line": "45.0.0.22 dev br1000 lladdr 00:00:00:00:00:22 STALE"}
+{"unix_time": 1796318062.668405, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318062.6686103, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.6687026, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.6688015, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.668876, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318062.6689775, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318062.669054, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.669172, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.6692674, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318062.6693656, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318063.0581543, "line": "Deleted ff02::1:ff8a:971d dev eth-host32 lladdr 33:33:ff:8a:97:1d NOARP"}
+{"unix_time": 1796318063.0593646, "line": "Deleted ff02::16 dev eth-host32 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318063.070678, "line": "Deleted dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318063.0708969, "line": "Deleted dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318063.2291634, "line": "Deleted ff02::1:fff7:9c82 dev eth-host31 lladdr 33:33:ff:f7:9c:82 NOARP"}
+{"unix_time": 1796318063.2297094, "line": "Deleted ff02::16 dev eth-host31 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318063.2436516, "line": "Deleted dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318063.2459345, "line": "Deleted dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318065.4687648, "line": "dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318065.469551, "line": "dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318065.473351, "line": "dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318065.490615, "line": "dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318065.5151484, "line": "dev eth-host12 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318065.5172184, "line": "dev eth-host11 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318065.5237825, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318065.5275674, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318065.6289566, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.629317, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318065.6301053, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.6307771, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318065.6320558, "line": "dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.6324196, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.6325276, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318065.6333504, "line": "dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.6335187, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.6338665, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318065.7378168, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318065.7386513, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318065.740279, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318065.7405612, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318065.7409286, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318065.742419, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318065.7436666, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318065.746889, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318065.7844777, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318065.7868059, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318065.7875423, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.787775, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.7885299, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.7978392, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318065.8109465, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318065.8193872, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318065.8219128, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.8228137, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.8270304, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.827971, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318065.8311906, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318065.838616, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318065.8591638, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318065.865531, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318065.9946132, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318065.994996, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.9951177, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.9953973, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.9955604, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318065.9956863, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318065.9957743, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.995939, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.9960384, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318065.996175, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318066.4147093, "line": "Deleted ff02::1:ff1e:f1cd dev eth-host22 lladdr 33:33:ff:1e:f1:cd NOARP"}
+{"unix_time": 1796318066.424784, "line": "Deleted ff02::16 dev eth-host22 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318066.4708314, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318066.4746826, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318066.4822419, "line": "Deleted ff02::1:ff32:5bc9 dev eth-host21 lladdr 33:33:ff:32:5b:c9 NOARP"}
+{"unix_time": 1796318066.486926, "line": "Deleted ff02::16 dev eth-host21 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318066.5095212, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318066.5096774, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318068.7355657, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318068.7368956, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318068.7372994, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318068.7411, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318068.7788367, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318068.7795212, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318068.7955503, "line": "dev eth-host22 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318068.7959893, "line": "dev eth-host21 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318068.8935757, "line": "dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318068.8941455, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318068.8943927, "line": "dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318068.894642, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318068.8947375, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318068.8949282, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318068.8950317, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318068.8952837, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318068.998092, "line": "45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318069.0040836, "line": "Deleted 45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318069.0073388, "line": "45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318069.0131125, "line": "Deleted 45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318069.0164392, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318069.0166712, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318069.0195506, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318069.0284224, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318069.050709, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318069.0571966, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318069.0580904, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.0604646, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.0625393, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.0658464, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318069.066079, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318069.067333, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318069.0770304, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.0813599, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.0836737, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.087949, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318069.0935278, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318069.102766, "line": "45.0.0.22 dev br1000 lladdr 00:00:00:00:00:22 STALE"}
+{"unix_time": 1796318069.1078653, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318069.1082165, "line": "45.0.0.21 dev br1000 lladdr 00:00:00:00:00:21 STALE"}
+{"unix_time": 1796318069.1485393, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318069.1488948, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.1492083, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.1495395, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.1497622, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318069.2507796, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318069.251606, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.2518451, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.2523148, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318069.2525237, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318069.5579143, "line": "Deleted ff02::16 dev eth-host11 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318069.5583646, "line": "Deleted ff02::1:ff7c:b1e dev eth-host11 lladdr 33:33:ff:7c:0b:1e NOARP"}
+{"unix_time": 1796318069.5820909, "line": "Deleted dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318069.5823374, "line": "Deleted dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318069.7011812, "line": "Deleted ff02::1:ffd6:a2b1 dev eth-host12 lladdr 33:33:ff:d6:a2:b1 NOARP"}
+{"unix_time": 1796318069.7028801, "line": "Deleted ff02::16 dev eth-host12 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318069.724263, "line": "Deleted dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318069.724976, "line": "Deleted dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318072.2178073, "line": "dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318072.2187474, "line": "dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318072.2211697, "line": "dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318072.2278082, "line": "dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318072.2481995, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318072.2696137, "line": "dev eth-host31 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318072.276595, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318072.2816803, "line": "dev eth-host32 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318072.3594882, "line": "dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.3599277, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.3601558, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318072.3603497, "line": "dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.3605254, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.3607147, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318072.360989, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.361158, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318072.3613038, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.3615398, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318072.467144, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318072.4704003, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318072.4708931, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318072.4739752, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318072.4742036, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318072.4761226, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318072.4770076, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318072.4870036, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318072.514553, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318072.5205498, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318072.5259738, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.5290015, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.540058, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.5403674, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318072.541358, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318072.5435934, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318072.5444353, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.5450852, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.5453565, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.552088, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318072.5919518, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318072.6078067, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318072.6219065, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318072.6230478, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318072.6710548, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318072.671234, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.6713817, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.671492, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.6716053, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318072.6716897, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318072.6717591, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.6718462, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.6719158, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318072.6720011, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318073.104813, "line": "Deleted ff02::1:ff1e:f1cd dev eth-host22 lladdr 33:33:ff:1e:f1:cd NOARP"}
+{"unix_time": 1796318073.1076305, "line": "Deleted ff02::16 dev eth-host22 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318073.1246464, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318073.1292071, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318073.191687, "line": "Deleted ff02::1:ff32:5bc9 dev eth-host21 lladdr 33:33:ff:32:5b:c9 NOARP"}
+{"unix_time": 1796318073.1935892, "line": "Deleted ff02::16 dev eth-host21 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318073.2250617, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318073.2282321, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318075.484384, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318075.4892316, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318075.49303, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318075.4984171, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318075.5276258, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318075.5308695, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318075.540821, "line": "dev eth-host21 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318075.546581, "line": "dev eth-host22 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318075.6323912, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.63391, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318075.6342568, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.6351993, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318075.6353195, "line": "dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.6355643, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318075.6359835, "line": "dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.6361485, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318075.7389822, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318075.7468333, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318075.747407, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318075.7500038, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318075.7526498, "line": "45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318075.7532845, "line": "Deleted 45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318075.7535489, "line": "45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318075.7632697, "line": "Deleted 45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318075.787693, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318075.789052, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318075.7904172, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.7907705, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.791477, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.795305, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318075.7962146, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318075.8013349, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318075.805195, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.807392, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.8112192, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.8150234, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318075.864596, "line": "45.0.0.21 dev br1000 lladdr 00:00:00:00:00:21 STALE"}
+{"unix_time": 1796318075.912388, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318075.9215832, "line": "45.0.0.22 dev br1000 lladdr 00:00:00:00:00:22 STALE"}
+{"unix_time": 1796318075.9319358, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318075.987015, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318075.987198, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.98767, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.9878633, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318075.9884653, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318076.074247, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318076.0745022, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318076.0746357, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318076.0747993, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318076.0751016, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318076.3841193, "line": "Deleted ff02::1:ff8a:971d dev eth-host32 lladdr 33:33:ff:8a:97:1d NOARP"}
+{"unix_time": 1796318076.3865042, "line": "Deleted ff02::16 dev eth-host32 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318076.3985903, "line": "Deleted dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318076.4003193, "line": "Deleted dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318076.4893174, "line": "Deleted ff02::1:fff7:9c82 dev eth-host31 lladdr 33:33:ff:f7:9c:82 NOARP"}
+{"unix_time": 1796318076.4896085, "line": "Deleted ff02::16 dev eth-host31 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318076.4996147, "line": "Deleted dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318076.4998822, "line": "Deleted dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318078.7656922, "line": "dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318078.7683215, "line": "dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318078.7733326, "line": "dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318078.780223, "line": "dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318078.8137455, "line": "dev eth-host12 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318078.8253336, "line": "dev eth-host11 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318078.8407593, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318078.8453162, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318078.9098408, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318078.9103706, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318078.9105895, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318078.91122, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318078.9115396, "line": "dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318078.911665, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318078.9119902, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318078.9121346, "line": "dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318078.9122813, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318078.912465, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318079.0144708, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318079.0155258, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318079.017373, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318079.0179458, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318079.0200336, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318079.021961, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318079.0223293, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318079.0234182, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318079.05857, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318079.0641038, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318079.064688, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318079.06612, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318079.069165, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.073766, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.0745447, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.0747476, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318079.0778937, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318079.0803947, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318079.0847352, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.0848925, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.0885932, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.0952833, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318079.1232505, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318079.1336823, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318079.1945822, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318079.1947238, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.1948524, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.1949499, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.1950634, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318079.2810931, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318079.2812107, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.2814238, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.2816496, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318079.2818425, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318079.750604, "line": "Deleted ff02::1:ff32:5bc9 dev eth-host21 lladdr 33:33:ff:32:5b:c9 NOARP"}
+{"unix_time": 1796318079.7510989, "line": "Deleted ff02::16 dev eth-host21 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318079.7513409, "line": "Deleted ff02::1:ff1e:f1cd dev eth-host22 lladdr 33:33:ff:1e:f1:cd NOARP"}
+{"unix_time": 1796318079.758411, "line": "Deleted ff02::16 dev eth-host22 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318079.778605, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318079.783067, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318079.7946353, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318079.796499, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318082.155142, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318082.1575603, "line": "dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318082.1592221, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318082.1596162, "line": "dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318082.1750221, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318082.188264, "line": "dev eth-host21 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318082.2009933, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318082.2149847, "line": "dev eth-host22 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318082.2908726, "line": "dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.29121, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318082.2921927, "line": "dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.2928562, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318082.293665, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:32 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.2941005, "line": "dev vni1000 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318082.2946303, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:31 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.2947845, "line": "dev vni1000 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318082.402441, "line": "45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318082.4046783, "line": "Deleted 45.0.0.21 dev br1000  FAILED"}
+{"unix_time": 1796318082.4049444, "line": "45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318082.405824, "line": "Deleted 45.0.0.22 dev br1000  FAILED"}
+{"unix_time": 1796318082.406216, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318082.4093502, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318082.412969, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318082.4145553, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318082.4444308, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318082.4476774, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318082.4495442, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.450325, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.4525986, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.4528341, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318082.4552934, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318082.4553964, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318082.459101, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.460929, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.461231, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.4621313, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318082.5239959, "line": "45.0.0.21 dev br1000 lladdr 00:00:00:00:00:21 STALE"}
+{"unix_time": 1796318082.534904, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318082.5481548, "line": "45.0.0.22 dev br1000 lladdr 00:00:00:00:00:22 STALE"}
+{"unix_time": 1796318082.5591137, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318082.6865485, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318082.6869264, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.6870174, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.6872551, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.6879537, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318082.6883006, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318082.6887257, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.688855, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.689026, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318082.6891444, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318083.0568793, "line": "Deleted ff02::1:ffd6:a2b1 dev eth-host12 lladdr 33:33:ff:d6:a2:b1 NOARP"}
+{"unix_time": 1796318083.0628214, "line": "Deleted ff02::16 dev eth-host12 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318083.086824, "line": "Deleted dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318083.087611, "line": "Deleted dev eth-host12 lladdr d2:58:5c:d6:a2:b1 PERMANENT"}
+{"unix_time": 1796318083.15309, "line": "Deleted ff02::16 dev eth-host11 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318083.1534412, "line": "Deleted ff02::1:ff7c:b1e dev eth-host11 lladdr 33:33:ff:7c:0b:1e NOARP"}
+{"unix_time": 1796318083.1670892, "line": "Deleted dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318083.1674874, "line": "Deleted dev eth-host11 lladdr c6:55:07:7c:0b:1e PERMANENT"}
+{"unix_time": 1796318083.9559941, "line": "Deleted ff02::1 dev eth-spine1 lladdr 33:33:00:00:00:01 NOARP"}
+{"unix_time": 1796318083.9583492, "line": "Deleted ff02::16 dev br1000 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318083.959163, "line": "Deleted ff02::1:ff46:cbd2 dev vni1000 lladdr 33:33:ff:46:cb:d2 NOARP"}
+{"unix_time": 1796318083.9593065, "line": "Deleted ff02::1:fffa:8200 dev eth-spine2 lladdr 33:33:ff:fa:82:00 NOARP"}
+{"unix_time": 1796318083.9594977, "line": "Deleted ff02::16 dev eth-spine1 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318083.9596322, "line": "Deleted ff02::1 dev eth-spine2 lladdr 33:33:00:00:00:01 NOARP"}
+{"unix_time": 1796318083.959754, "line": "Deleted ff02::1:ff00:101 dev br1000 lladdr 33:33:ff:00:01:01 NOARP"}
+{"unix_time": 1796318083.9599283, "line": "Deleted ff02::16 dev vni1000 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318083.9600873, "line": "Deleted ff02::16 dev br500 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318083.9602249, "line": "Deleted ff02::1:ffc4:687e dev eth-spine1 lladdr 33:33:ff:c4:68:7e NOARP"}
+{"unix_time": 1796318083.9603555, "line": "Deleted ff02::1:ff46:d2b4 dev br500 lladdr 33:33:ff:46:d2:b4 NOARP"}
+{"unix_time": 1796318083.9604495, "line": "Deleted ff02::16 dev vni500 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318083.960586, "line": "Deleted ff02::1:ffa8:cd5e dev vni500 lladdr 33:33:ff:a8:cd:5e NOARP"}
+{"unix_time": 1796318083.9606857, "line": "Deleted ff02::16 dev eth-spine2 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318085.425577, "line": "dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318085.4449313, "line": "dev eth-host32 lladdr 82:a0:70:8a:97:1d PERMANENT"}
+{"unix_time": 1796318085.4582658, "line": "dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318085.4628127, "line": "dev eth-host31 lladdr 3e:79:af:f7:9c:82 PERMANENT"}
+{"unix_time": 1796318085.477216, "line": "dev eth-host32 lladdr 00:00:00:00:00:32 REACHABLE"}
+{"unix_time": 1796318085.4853945, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318085.4936364, "line": "dev eth-host31 lladdr 00:00:00:00:00:31 REACHABLE"}
+{"unix_time": 1796318085.497024, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318085.5837078, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:11 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.586007, "line": "dev vni1000 lladdr 00:00:00:00:00:11 REACHABLE"}
+{"unix_time": 1796318085.5867877, "line": "10.0.0.1 dev vni1000 lladdr 00:00:00:00:00:12 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.5871086, "line": "dev vni1000 lladdr 00:00:00:00:00:12 REACHABLE"}
+{"unix_time": 1796318085.5875125, "line": "dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.587889, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:21 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.5881784, "line": "dev vni1000 lladdr 00:00:00:00:00:21 REACHABLE"}
+{"unix_time": 1796318085.5885532, "line": "dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.5888305, "line": "10.0.0.2 dev vni1000 lladdr 00:00:00:00:00:22 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.5890083, "line": "dev vni1000 lladdr 00:00:00:00:00:22 REACHABLE"}
+{"unix_time": 1796318085.694674, "line": "45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318085.6985164, "line": "Deleted 45.0.0.32 dev br1000  FAILED"}
+{"unix_time": 1796318085.6990995, "line": "45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318085.7000368, "line": "Deleted 45.0.0.31 dev br1000  FAILED"}
+{"unix_time": 1796318085.7003167, "line": "45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318085.7016683, "line": "Deleted 45.0.0.11 dev br1000  FAILED"}
+{"unix_time": 1796318085.7020166, "line": "45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318085.7090604, "line": "Deleted 45.0.0.12 dev br1000  FAILED"}
+{"unix_time": 1796318085.7450478, "line": "10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318085.7456963, "line": "Deleted 10.0.0.1 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318085.7505293, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.751866, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.7567391, "line": "Deleted 10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.7727644, "line": "Deleted dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318085.7730348, "line": "10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318085.7738974, "line": "Deleted 10.0.0.2 dev br500  FAILED proto zebra "}
+{"unix_time": 1796318085.7745535, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.7874706, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.7889173, "line": "Deleted 10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.792886, "line": "Deleted dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318085.8704934, "line": "45.0.0.32 dev br1000 lladdr 00:00:00:00:00:32 STALE"}
+{"unix_time": 1796318085.9270935, "line": "45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE"}
+{"unix_time": 1796318085.9272814, "line": "45.0.0.12 dev br1000 lladdr 00:00:00:00:00:12 STALE"}
+{"unix_time": 1796318085.9359965, "line": "45.0.0.31 dev br1000 lladdr 00:00:00:00:00:31 STALE"}
+{"unix_time": 1796318085.9926393, "line": "10.0.0.2 dev br500 lladdr 3e:73:b9:76:82:05 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318085.9933646, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.9935546, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.9940045, "line": "10.0.0.2 dev vni500 lladdr 3e:73:b9:76:82:05 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.994285, "line": "dev vni500 lladdr 3e:73:b9:76:82:05 REACHABLE"}
+{"unix_time": 1796318085.9945607, "line": "10.0.0.1 dev br500 lladdr 8e:de:66:6a:de:27 extern_learn  NOARP proto zebra "}
+{"unix_time": 1796318085.9947894, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.9951181, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.9952555, "line": "10.0.0.1 dev vni500 lladdr 8e:de:66:6a:de:27 extern_learn  REACHABLE"}
+{"unix_time": 1796318085.995403, "line": "dev vni500 lladdr 8e:de:66:6a:de:27 REACHABLE"}
+{"unix_time": 1796318086.4127185, "line": "Deleted ff02::1:ff1e:f1cd dev eth-host22 lladdr 33:33:ff:1e:f1:cd NOARP"}
+{"unix_time": 1796318086.4130886, "line": "Deleted ff02::16 dev eth-host22 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318086.424766, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318086.4251876, "line": "Deleted dev eth-host22 lladdr 5a:92:c3:1e:f1:cd PERMANENT"}
+{"unix_time": 1796318086.489928, "line": "Deleted ff02::1:ff32:5bc9 dev eth-host21 lladdr 33:33:ff:32:5b:c9 NOARP"}
+{"unix_time": 1796318086.4928873, "line": "Deleted ff02::16 dev eth-host21 lladdr 33:33:00:00:00:16 NOARP"}
+{"unix_time": 1796318086.5202053, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}
+{"unix_time": 1796318086.5204637, "line": "Deleted dev eth-host21 lladdr 12:64:73:32:5b:c9 PERMANENT"}

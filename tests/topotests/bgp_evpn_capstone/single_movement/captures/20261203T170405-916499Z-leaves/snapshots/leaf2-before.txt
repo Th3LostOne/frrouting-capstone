@@ -1,0 +1,215 @@
+# leaf2 before unix_time=1796317449.479279
+
+### ip -o link show
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: eth-spine1@if3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000\    link/ether 56:15:42:db:b1:ec brd ff:ff:ff:ff:ff:ff link-netnsid 0
+3: eth-spine2@if8: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000\    link/ether 76:4a:63:3d:c9:b0 brd ff:ff:ff:ff:ff:ff link-netnsid 1
+4: eth-host21@if14: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br1000 state UP mode DEFAULT group default qlen 1000\    link/ether 4e:dc:f2:86:6a:c0 brd ff:ff:ff:ff:ff:ff link-netnsid 2
+5: eth-host22@if15: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br1000 state UP mode DEFAULT group default qlen 1000\    link/ether a6:13:38:8f:c2:63 brd ff:ff:ff:ff:ff:ff link-netnsid 3
+6: VRF500: <NOARP,MASTER,UP,LOWER_UP> mtu 65575 qdisc noqueue state UP mode DEFAULT group default qlen 1000\    link/ether 36:cc:4b:0b:d7:bf brd ff:ff:ff:ff:ff:ff
+7: br500: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master VRF500 state UP mode DEFAULT group default qlen 1000\    link/ether 0e:e4:97:05:fc:ca brd ff:ff:ff:ff:ff:ff
+8: vni500: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br500 state UNKNOWN mode DEFAULT group default qlen 1000\    link/ether 0e:e4:97:05:fc:ca brd ff:ff:ff:ff:ff:ff
+9: br1000: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master VRF500 state UP mode DEFAULT group default qlen 1000\    link/ether 00:00:5e:00:01:01 brd ff:ff:ff:ff:ff:ff
+10: vni1000: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br1000 state UNKNOWN mode DEFAULT group default qlen 1000\    link/ether d6:e6:1b:56:cf:79 brd ff:ff:ff:ff:ff:ff
+
+### bridge fdb show br br1000
+00:00:00:00:00:21 dev eth-host21 master br1000 
+4e:dc:f2:86:6a:c0 dev eth-host21 vlan 1 master br1000 permanent
+4e:dc:f2:86:6a:c0 dev eth-host21 master br1000 permanent
+33:33:00:00:00:01 dev eth-host21 self permanent
+33:33:00:00:00:02 dev eth-host21 self permanent
+01:00:5e:00:00:01 dev eth-host21 self permanent
+33:33:ff:86:6a:c0 dev eth-host21 self permanent
+33:33:ff:00:00:00 dev eth-host21 self permanent
+00:00:00:00:00:22 dev eth-host22 master br1000 
+66:fa:15:eb:a5:f7 dev eth-host22 master br1000 
+a6:13:38:8f:c2:63 dev eth-host22 vlan 1 master br1000 permanent
+a6:13:38:8f:c2:63 dev eth-host22 master br1000 permanent
+33:33:00:00:00:01 dev eth-host22 self permanent
+33:33:00:00:00:02 dev eth-host22 self permanent
+01:00:5e:00:00:01 dev eth-host22 self permanent
+33:33:ff:8f:c2:63 dev eth-host22 self permanent
+33:33:ff:00:00:00 dev eth-host22 self permanent
+33:33:00:00:00:01 dev br1000 self permanent
+33:33:00:00:00:02 dev br1000 self permanent
+01:00:5e:00:00:6a dev br1000 self permanent
+33:33:00:00:00:6a dev br1000 self permanent
+01:00:5e:00:00:01 dev br1000 self permanent
+33:33:ff:00:01:01 dev br1000 self permanent
+33:33:ff:00:00:00 dev br1000 self permanent
+00:00:5e:00:01:01 dev br1000 vlan 1 master br1000 permanent
+00:00:5e:00:01:01 dev br1000 master br1000 permanent
+00:00:00:00:00:42 dev vni1000 vlan 1 extern_learn master br1000 
+00:00:00:00:00:42 dev vni1000 extern_learn master br1000 
+00:00:00:00:00:41 dev vni1000 vlan 1 extern_learn master br1000 
+00:00:00:00:00:41 dev vni1000 extern_learn master br1000 
+ee:59:34:4b:35:00 dev vni1000 vlan 1 extern_learn master br1000 
+ee:59:34:4b:35:00 dev vni1000 extern_learn master br1000 
+00:00:00:00:00:12 dev vni1000 vlan 1 extern_learn master br1000 
+00:00:00:00:00:12 dev vni1000 extern_learn master br1000 
+00:00:00:00:00:11 dev vni1000 vlan 1 extern_learn master br1000 
+00:00:00:00:00:11 dev vni1000 extern_learn master br1000 
+00:00:00:00:00:32 dev vni1000 vlan 1 extern_learn master br1000 
+00:00:00:00:00:32 dev vni1000 extern_learn master br1000 
+00:00:00:00:00:31 dev vni1000 vlan 1 extern_learn master br1000 
+00:00:00:00:00:31 dev vni1000 extern_learn master br1000 
+d6:e6:1b:56:cf:79 dev vni1000 vlan 1 master br1000 permanent
+d6:e6:1b:56:cf:79 dev vni1000 master br1000 permanent
+00:00:00:00:00:00 dev vni1000 dst 10.0.0.3 self permanent
+00:00:00:00:00:00 dev vni1000 dst 10.0.0.1 self permanent
+00:00:00:00:00:00 dev vni1000 dst 10.0.0.4 self permanent
+00:00:00:00:00:12 dev vni1000 dst 10.0.0.1 self extern_learn 
+00:00:00:00:00:42 dev vni1000 dst 10.0.0.4 self extern_learn 
+00:00:00:00:00:11 dev vni1000 dst 10.0.0.1 self extern_learn 
+00:00:00:00:00:41 dev vni1000 dst 10.0.0.4 self extern_learn 
+00:00:00:00:00:32 dev vni1000 dst 10.0.0.3 self extern_learn 
+ee:59:34:4b:35:00 dev vni1000 dst 10.0.0.1 self extern_learn 
+00:00:00:00:00:31 dev vni1000 dst 10.0.0.3 self extern_learn 
+
+### ip neigh show
+10.0.0.1 dev br500 lladdr 56:3d:a0:78:08:63 extern_learn  NOARP proto zebra 
+169.254.0.1 dev eth-spine2 lladdr 9a:d3:be:22:2f:f0 PERMANENT proto zebra 
+169.254.0.1 dev eth-spine1 lladdr 0e:ec:59:06:75:e0 PERMANENT proto zebra 
+10.0.0.5 dev br500 lladdr d2:ac:76:95:d8:4e extern_learn  NOARP proto zebra 
+45.0.0.11 dev br1000 lladdr 00:00:00:00:00:11 STALE
+fe80::cec:59ff:fe06:75e0 dev eth-spine1 lladdr 0e:ec:59:06:75:e0 router REACHABLE
+fe80::98d3:beff:fe22:2ff0 dev eth-spine2 lladdr 9a:d3:be:22:2f:f0 router REACHABLE
+
+### show evpn mac vni 1000
+Number of MACs (local and remote) known for this VNI: 10
+Flags: N=sync-neighs, I=local-inactive, P=peer-active, X=peer-proxy
+MAC               Type   Flags Intf/Remote ES/VTEP                     VLAN  Seq #'s
+00:00:00:00:00:41 remote       10.0.0.4                                      0/0
+00:00:00:00:00:42 remote       10.0.0.4                                      0/0
+00:00:00:00:00:11 remote       10.0.0.1                                      1/0
+00:00:00:00:00:12 remote       10.0.0.1                                      0/0
+66:fa:15:eb:a5:f7 local        eth-host22                                    0/0
+00:00:00:00:00:31 remote       10.0.0.3                                      0/0
+00:00:00:00:00:21 local        eth-host21                                    0/0
+00:00:00:00:00:22 local        eth-host22                                    0/0
+00:00:00:00:00:32 remote       10.0.0.3                                      0/0
+ee:59:34:4b:35:00 remote       10.0.0.1                                      0/0
+
+### show evpn arp-cache vni 1000
+Number of ARPs (local and remote) known for this VNI: 1
+Flags: I=local-inactive, P=peer-active, X=peer-proxy
+Neighbor  Type   Flags State    MAC               Remote ES/VTEP Seq #'s
+45.0.0.11 remote       active   00:00:00:00:00:11 10.0.0.1 0/0
+
+### show bgp l2vpn evpn route type macip
+BGP table version is 9, local router ID is 10.0.0.2
+Status codes:  s suppressed, d damped, h history, u unsorted, * valid, > best, = multipath,
+               i internal, r RIB-failure, S Stale, R Removed
+Origin codes:  i - IGP, e - EGP, ? - incomplete
+EVPN type-1 prefix: [1]:[EthTag]:[ESI]:[IPlen]:[VTEP-IP]:[Frag-id]
+EVPN type-2 prefix: [2]:[EthTag]:[MAClen]:[MAC]:[IPlen]:[IP]
+EVPN type-3 prefix: [3]:[EthTag]:[IPlen]:[OrigIP]
+EVPN type-4 prefix: [4]:[ESI]:[IPlen]:[OrigIP]
+EVPN type-5 prefix: [5]:[EthTag]:[IPlen]:[IP]
+
+   Network          Next Hop            Metric LocPrf Weight Path
+                    Extended Community
+Route Distinguisher: 10.0.0.1:1000
+ *>  [2]:[0]:[48]:[00:00:00:00:00:11] RD 10.0.0.1:1000
+                    10.0.0.1(spine1)
+                                                             0 65000 65011 i
+                    RT:1000:1000 ET:8
+ *=  [2]:[0]:[48]:[00:00:00:00:00:11] RD 10.0.0.1:1000
+                    10.0.0.1(spine2)
+                                                             0 65000 65011 i
+                    RT:1000:1000 ET:8
+ *>  [2]:[0]:[48]:[00:00:00:00:00:11]:[32]:[45.0.0.11] RD 10.0.0.1:1000
+                    10.0.0.1(spine1)
+                                                             0 65000 65011 i
+                    RT:500:500 RT:1000:1000 ET:8 Rmac:56:3d:a0:78:08:63
+ *=  [2]:[0]:[48]:[00:00:00:00:00:11]:[32]:[45.0.0.11] RD 10.0.0.1:1000
+                    10.0.0.1(spine2)
+                                                             0 65000 65011 i
+                    RT:500:500 RT:1000:1000 ET:8 Rmac:56:3d:a0:78:08:63
+ *>  [2]:[0]:[48]:[00:00:00:00:00:12] RD 10.0.0.1:1000
+                    10.0.0.1(spine1)
+                                                             0 65000 65011 i
+                    RT:1000:1000 ET:8
+ *=  [2]:[0]:[48]:[00:00:00:00:00:12] RD 10.0.0.1:1000
+                    10.0.0.1(spine2)
+                                                             0 65000 65011 i
+                    RT:1000:1000 ET:8
+ *>  [2]:[0]:[48]:[ee:59:34:4b:35:00] RD 10.0.0.1:1000
+                    10.0.0.1(spine1)
+                                                             0 65000 65011 i
+                    RT:1000:1000 ET:8
+ *=  [2]:[0]:[48]:[ee:59:34:4b:35:00] RD 10.0.0.1:1000
+                    10.0.0.1(spine2)
+                                                             0 65000 65011 i
+                    RT:1000:1000 ET:8
+Route Distinguisher: 10.0.0.2:1000
+ *>  [2]:[0]:[48]:[00:00:00:00:00:21] RD 10.0.0.2:1000
+                    10.0.0.2(leaf2)                    32768 i
+                    ET:8 RT:1000:1000
+ *>  [2]:[0]:[48]:[00:00:00:00:00:22] RD 10.0.0.2:1000
+                    10.0.0.2(leaf2)                    32768 i
+                    ET:8 RT:1000:1000
+ *>  [2]:[0]:[48]:[66:fa:15:eb:a5:f7] RD 10.0.0.2:1000
+                    10.0.0.2(leaf2)                    32768 i
+                    ET:8 RT:1000:1000
+Route Distinguisher: 10.0.0.3:1000
+ *>  [2]:[0]:[48]:[00:00:00:00:00:31] RD 10.0.0.3:1000
+                    10.0.0.3(spine2)
+                                                             0 65000 65013 i
+                    RT:1000:1000 ET:8
+ *=  [2]:[0]:[48]:[00:00:00:00:00:31] RD 10.0.0.3:1000
+                    10.0.0.3(spine1)
+                                                             0 65000 65013 i
+                    RT:1000:1000 ET:8
+ *>  [2]:[0]:[48]:[00:00:00:00:00:32] RD 10.0.0.3:1000
+                    10.0.0.3(spine2)
+                                                             0 65000 65013 i
+                    RT:1000:1000 ET:8
+ *=  [2]:[0]:[48]:[00:00:00:00:00:32] RD 10.0.0.3:1000
+                    10.0.0.3(spine1)
+                                                             0 65000 65013 i
+                    RT:1000:1000 ET:8
+Route Distinguisher: 10.0.0.4:1000
+ *>  [2]:[0]:[48]:[00:00:00:00:00:41] RD 10.0.0.4:1000
+                    10.0.0.4(spine1)
+                                                             0 65000 65014 i
+                    RT:1000:1000 ET:8
+ *=  [2]:[0]:[48]:[00:00:00:00:00:41] RD 10.0.0.4:1000
+                    10.0.0.4(spine2)
+                                                             0 65000 65014 i
+                    RT:1000:1000 ET:8
+ *>  [2]:[0]:[48]:[00:00:00:00:00:42] RD 10.0.0.4:1000
+                    10.0.0.4(spine1)
+                                                             0 65000 65014 i
+                    RT:1000:1000 ET:8
+ *=  [2]:[0]:[48]:[00:00:00:00:00:42] RD 10.0.0.4:1000
+                    10.0.0.4(spine2)
+                                                             0 65000 65014 i
+                    RT:1000:1000 ET:8
+Route Distinguisher: 10.0.0.5:2000
+ *>  [2]:[0]:[48]:[00:00:00:00:00:51] RD 10.0.0.5:2000
+                    10.0.0.5(spine1)
+                                                             0 65000 65015 i
+                    RT:2000:2000 ET:8
+ *=  [2]:[0]:[48]:[00:00:00:00:00:51] RD 10.0.0.5:2000
+                    10.0.0.5(spine2)
+                                                             0 65000 65015 i
+                    RT:2000:2000 ET:8
+
+Displayed 12 prefixes (21 paths) (of requested type)
+
+### show ip route vrf VRF500
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, D - SHARP,
+       F - PBR, f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF VRF500:
+B>* 20.0.0.0/24 [20/0] via 10.0.0.5, br500 onlink, weight 1, 00:00:03
+                       via 10.0.0.5, br500 onlink (dup), weight 1, 00:00:03
+C>* 45.0.0.0/24 is directly connected, br1000, weight 1, 00:00:07
+L>* 45.0.0.1/32 is directly connected, br1000, weight 1, 00:00:07
+B>* 45.0.0.11/32 [20/0] via 10.0.0.1, br500 onlink, weight 1, 00:00:00
+                        via 10.0.0.1, br500 onlink (dup), weight 1, 00:00:00

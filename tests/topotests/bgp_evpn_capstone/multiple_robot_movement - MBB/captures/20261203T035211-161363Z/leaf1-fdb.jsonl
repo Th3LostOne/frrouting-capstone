@@ -1,0 +1,596 @@
+{"unix_time": 1796269941.8803434, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269941.8810277, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269941.8864174, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269941.8868291, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269942.2928858, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269942.2938411, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269942.2941673, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269942.2947547, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269942.9420314, "line": "92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269942.9503624, "line": "92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269942.9542515, "line": "9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269942.9565403, "line": "9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269943.2639184, "line": "00:00:00:00:00:32 dev eth-host32 master br1000 "}
+{"unix_time": 1796269943.283114, "line": "00:00:00:00:00:12 dev vni1000 master br1000 "}
+{"unix_time": 1796269943.2946832, "line": "00:00:00:00:00:11 dev vni1000 master br1000 "}
+{"unix_time": 1796269943.2987843, "line": "00:00:00:00:00:31 dev eth-host31 master br1000 "}
+{"unix_time": 1796269943.385835, "line": "00:00:00:00:00:21 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269943.38684, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269943.3873513, "line": "00:00:00:00:00:22 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269943.3889399, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269943.391968, "line": "00:00:00:00:00:12 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269943.3926687, "line": "00:00:00:00:00:12 dev vni1000 vlan 1 extern_learn master br1000 "}
+{"unix_time": 1796269943.39509, "line": "00:00:00:00:00:12 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269943.3993359, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269943.3997443, "line": "00:00:00:00:00:11 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269943.4005115, "line": "00:00:00:00:00:11 dev vni1000 vlan 1 extern_learn master br1000 "}
+{"unix_time": 1796269943.401131, "line": "00:00:00:00:00:11 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269943.4045303, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269943.5434566, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269943.54369, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269943.5439944, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269943.544172, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269943.544282, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269943.544412, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269943.544576, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269943.5447855, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269943.9454396, "line": "Deleted 32:38:f1:c5:0b:30 dev eth-host12 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269943.9462552, "line": "Deleted 32:38:f1:c5:0b:30 dev eth-host12 master br1000 permanent"}
+{"unix_time": 1796269943.9586952, "line": "Deleted 4e:a2:95:d9:05:7e dev eth-host11 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269943.960661, "line": "Deleted 4e:a2:95:d9:05:7e dev eth-host11 master br1000 permanent"}
+{"unix_time": 1796269946.6396236, "line": "3e:4a:36:66:03:b9 dev eth-host21 master br1000 permanent"}
+{"unix_time": 1796269946.6399016, "line": "3e:4a:36:66:03:b9 dev eth-host21 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269946.6486573, "line": "ee:d1:22:cd:42:52 dev eth-host22 master br1000 permanent"}
+{"unix_time": 1796269946.6515565, "line": "ee:d1:22:cd:42:52 dev eth-host22 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269946.955439, "line": "00:00:00:00:00:22 dev eth-host22 master br1000 "}
+{"unix_time": 1796269947.0051398, "line": "00:00:00:00:00:21 dev eth-host21 master br1000 "}
+{"unix_time": 1796269947.0115283, "line": "00:00:00:00:00:31 dev vni1000 master br1000 "}
+{"unix_time": 1796269947.0199523, "line": "00:00:00:00:00:32 dev vni1000 master br1000 "}
+{"unix_time": 1796269947.0528185, "line": "00:00:00:00:00:11 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269947.0531921, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269947.1032128, "line": "00:00:00:00:00:12 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269947.1033752, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269947.1039388, "line": "00:00:00:00:00:31 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269947.1040406, "line": "00:00:00:00:00:31 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269947.1041439, "line": "00:00:00:00:00:31 dev vni1000 self "}
+{"unix_time": 1796269947.104335, "line": "00:00:00:00:00:32 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269947.104586, "line": "00:00:00:00:00:32 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269947.1047304, "line": "00:00:00:00:00:32 dev vni1000 self "}
+{"unix_time": 1796269947.1049213, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269947.1050677, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269947.1052237, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269947.1054564, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269947.1056495, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269947.1057897, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269947.1059186, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269947.1060493, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269947.15903, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269947.1592648, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269947.1593928, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269947.1594844, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269947.1596112, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269947.1596987, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269947.15979, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269947.159926, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269947.6978679, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269947.709379, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269947.7398, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269947.7403023, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269950.0791793, "line": "92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269950.0887794, "line": "92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269950.0890017, "line": "9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269950.0938716, "line": "9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269950.1564097, "line": "00:00:00:00:00:22 dev vni1000 master br1000 "}
+{"unix_time": 1796269950.1732552, "line": "00:00:00:00:00:32 dev eth-host32 master br1000 "}
+{"unix_time": 1796269950.1747377, "line": "00:00:00:00:00:21 dev vni1000 master br1000 "}
+{"unix_time": 1796269950.181943, "line": "00:00:00:00:00:31 dev eth-host31 master br1000 "}
+{"unix_time": 1796269950.2549531, "line": "00:00:00:00:00:12 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269950.2553005, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269950.2555666, "line": "00:00:00:00:00:11 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269950.2624786, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269950.263128, "line": "00:00:00:00:00:22 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269950.2638674, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269950.2641072, "line": "00:00:00:00:00:21 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269950.2648852, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269950.4124274, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269950.4141681, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269950.4157197, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269950.419388, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269950.4202158, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269950.4260402, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269950.4405735, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269950.4462488, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269950.5757802, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269950.575998, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269950.5764809, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269950.577055, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269950.6542563, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269950.6546988, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269950.6554558, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269950.657295, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269951.105109, "line": "Deleted 3e:4a:36:66:03:b9 dev eth-host21 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269951.1056058, "line": "Deleted 3e:4a:36:66:03:b9 dev eth-host21 master br1000 permanent"}
+{"unix_time": 1796269951.117675, "line": "Deleted ee:d1:22:cd:42:52 dev eth-host22 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269951.1181972, "line": "Deleted ee:d1:22:cd:42:52 dev eth-host22 master br1000 permanent"}
+{"unix_time": 1796269953.5722802, "line": "4e:a2:95:d9:05:7e dev eth-host11 master br1000 permanent"}
+{"unix_time": 1796269953.574883, "line": "4e:a2:95:d9:05:7e dev eth-host11 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269953.5976336, "line": "32:38:f1:c5:0b:30 dev eth-host12 master br1000 permanent"}
+{"unix_time": 1796269953.60846, "line": "32:38:f1:c5:0b:30 dev eth-host12 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269953.6140246, "line": "00:00:00:00:00:31 dev vni1000 master br1000 "}
+{"unix_time": 1796269953.6142662, "line": "00:00:00:00:00:11 dev eth-host11 master br1000 "}
+{"unix_time": 1796269953.6222332, "line": "00:00:00:00:00:32 dev vni1000 master br1000 "}
+{"unix_time": 1796269953.6239104, "line": "00:00:00:00:00:12 dev eth-host12 master br1000 "}
+{"unix_time": 1796269953.7207246, "line": "00:00:00:00:00:31 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269953.7210288, "line": "00:00:00:00:00:31 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269953.7212863, "line": "00:00:00:00:00:31 dev vni1000 self "}
+{"unix_time": 1796269953.7213778, "line": "00:00:00:00:00:32 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269953.7215025, "line": "00:00:00:00:00:32 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269953.7216587, "line": "00:00:00:00:00:32 dev vni1000 self "}
+{"unix_time": 1796269953.721747, "line": "00:00:00:00:00:22 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269953.7218277, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269953.7219174, "line": "00:00:00:00:00:21 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269953.7220483, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269953.8799338, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269953.8805807, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269953.8811846, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269953.888875, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269953.8970656, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269953.897312, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269953.9127572, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269953.9207726, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269954.224952, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269954.225721, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269954.226743, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269954.227272, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269954.227557, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269954.228026, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269954.2281704, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269954.2283795, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269954.7646983, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269954.7650924, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269954.7708807, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269954.7712705, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269956.9967728, "line": "92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269957.002955, "line": "92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269957.0109499, "line": "9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269957.0142877, "line": "9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269957.041837, "line": "00:00:00:00:00:32 dev eth-host32 master br1000 "}
+{"unix_time": 1796269957.0455422, "line": "00:00:00:00:00:31 dev eth-host31 master br1000 "}
+{"unix_time": 1796269957.0641482, "line": "00:00:00:00:00:11 dev vni1000 master br1000 "}
+{"unix_time": 1796269957.0785186, "line": "00:00:00:00:00:12 dev vni1000 master br1000 "}
+{"unix_time": 1796269957.1604083, "line": "00:00:00:00:00:11 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269957.16064, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269957.1610281, "line": "00:00:00:00:00:12 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269957.1613543, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269957.1619465, "line": "00:00:00:00:00:22 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269957.1627297, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269957.1641269, "line": "00:00:00:00:00:21 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269957.165579, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269957.3173223, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269957.3188732, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269957.3193564, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269957.3203115, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269957.3206851, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269957.327388, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269957.3287232, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269957.3290873, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269957.5509846, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269957.5518286, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269957.5530758, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269957.553486, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269957.6051183, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269957.6052227, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269957.605331, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269957.6054783, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269958.0159326, "line": "Deleted 32:38:f1:c5:0b:30 dev eth-host12 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269958.0174067, "line": "Deleted 32:38:f1:c5:0b:30 dev eth-host12 master br1000 permanent"}
+{"unix_time": 1796269958.0210097, "line": "Deleted 4e:a2:95:d9:05:7e dev eth-host11 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269958.0213094, "line": "Deleted 4e:a2:95:d9:05:7e dev eth-host11 master br1000 permanent"}
+{"unix_time": 1796269960.4255345, "line": "3e:4a:36:66:03:b9 dev eth-host21 master br1000 permanent"}
+{"unix_time": 1796269960.4720142, "line": "3e:4a:36:66:03:b9 dev eth-host21 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269960.5191922, "line": "ee:d1:22:cd:42:52 dev eth-host22 master br1000 permanent"}
+{"unix_time": 1796269960.5276828, "line": "ee:d1:22:cd:42:52 dev eth-host22 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269960.5901713, "line": "00:00:00:00:00:31 dev vni1000 master br1000 "}
+{"unix_time": 1796269960.6022134, "line": "00:00:00:00:00:21 dev eth-host21 master br1000 "}
+{"unix_time": 1796269960.6124253, "line": "00:00:00:00:00:22 dev eth-host22 master br1000 "}
+{"unix_time": 1796269960.6168103, "line": "00:00:00:00:00:32 dev vni1000 master br1000 "}
+{"unix_time": 1796269960.6973858, "line": "00:00:00:00:00:31 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269960.6983998, "line": "00:00:00:00:00:31 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269960.7001407, "line": "00:00:00:00:00:31 dev vni1000 self "}
+{"unix_time": 1796269960.700924, "line": "00:00:00:00:00:32 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269960.7013886, "line": "00:00:00:00:00:32 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269960.7019138, "line": "00:00:00:00:00:32 dev vni1000 self "}
+{"unix_time": 1796269960.7027495, "line": "00:00:00:00:00:11 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269960.703645, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269960.7041078, "line": "00:00:00:00:00:12 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269960.7042608, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269960.8583343, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269960.8618777, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269960.8629553, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269960.8634834, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269960.8668003, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269960.8692112, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269960.869395, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269960.869879, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269961.1864774, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269961.188402, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269961.1923127, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269961.1928296, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269961.1934164, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269961.1936674, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269961.1937792, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269961.194203, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269961.6958601, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269961.7037926, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269961.714483, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269961.7161748, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269964.262791, "line": "92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269964.2650454, "line": "92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269964.265272, "line": "9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269964.2675416, "line": "9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269964.292686, "line": "00:00:00:00:00:31 dev eth-host31 master br1000 "}
+{"unix_time": 1796269964.3027604, "line": "00:00:00:00:00:32 dev eth-host32 master br1000 "}
+{"unix_time": 1796269964.310931, "line": "00:00:00:00:00:21 dev vni1000 master br1000 "}
+{"unix_time": 1796269964.3118339, "line": "00:00:00:00:00:22 dev vni1000 master br1000 "}
+{"unix_time": 1796269964.4042308, "line": "00:00:00:00:00:11 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269964.404675, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269964.4048114, "line": "00:00:00:00:00:12 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269964.4049413, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269964.4051466, "line": "00:00:00:00:00:21 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269964.4054103, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269964.406024, "line": "00:00:00:00:00:22 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269964.4064682, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269964.56019, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269964.5607014, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269964.5614116, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269964.5801635, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269964.596831, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269964.5996466, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269964.60001, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269964.6005301, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269964.8310142, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269964.831342, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269964.831565, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269964.831726, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269964.8822649, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269964.882774, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269964.8830976, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269964.883631, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269965.6112382, "line": "Deleted 3e:4a:36:66:03:b9 dev eth-host21 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269965.6179209, "line": "Deleted 3e:4a:36:66:03:b9 dev eth-host21 master br1000 permanent"}
+{"unix_time": 1796269965.6304922, "line": "Deleted ee:d1:22:cd:42:52 dev eth-host22 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269965.6308398, "line": "Deleted ee:d1:22:cd:42:52 dev eth-host22 master br1000 permanent"}
+{"unix_time": 1796269967.9288175, "line": "4e:a2:95:d9:05:7e dev eth-host11 master br1000 permanent"}
+{"unix_time": 1796269967.9348903, "line": "4e:a2:95:d9:05:7e dev eth-host11 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269967.9353912, "line": "32:38:f1:c5:0b:30 dev eth-host12 master br1000 permanent"}
+{"unix_time": 1796269967.937318, "line": "32:38:f1:c5:0b:30 dev eth-host12 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269967.9688897, "line": "00:00:00:00:00:11 dev eth-host11 master br1000 "}
+{"unix_time": 1796269967.9781868, "line": "00:00:00:00:00:12 dev eth-host12 master br1000 "}
+{"unix_time": 1796269968.003076, "line": "00:00:00:00:00:32 dev vni1000 master br1000 "}
+{"unix_time": 1796269968.0051863, "line": "00:00:00:00:00:31 dev vni1000 master br1000 "}
+{"unix_time": 1796269968.080308, "line": "00:00:00:00:00:32 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269968.0805616, "line": "00:00:00:00:00:32 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269968.0814097, "line": "00:00:00:00:00:32 dev vni1000 self "}
+{"unix_time": 1796269968.081926, "line": "00:00:00:00:00:31 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269968.0830142, "line": "00:00:00:00:00:31 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269968.0836158, "line": "00:00:00:00:00:31 dev vni1000 self "}
+{"unix_time": 1796269968.0839522, "line": "00:00:00:00:00:21 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269968.0844007, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269968.0850358, "line": "00:00:00:00:00:22 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269968.0855281, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269968.2384403, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269968.2398999, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269968.24469, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269968.2467632, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269968.2474349, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269968.2480206, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269968.2544432, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269968.2549105, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269968.5194135, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269968.5254335, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269968.5261447, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269968.5268393, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269968.5272381, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269968.5274384, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269968.528209, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269968.5283778, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269968.950726, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269968.9515789, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269968.9657152, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269968.966806, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269971.8102825, "line": "92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269971.8187306, "line": "92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269971.823805, "line": "9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269971.8535035, "line": "9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269971.896135, "line": "00:00:00:00:00:32 dev eth-host32 master br1000 "}
+{"unix_time": 1796269971.9045932, "line": "00:00:00:00:00:11 dev vni1000 master br1000 "}
+{"unix_time": 1796269971.9075012, "line": "00:00:00:00:00:12 dev vni1000 master br1000 "}
+{"unix_time": 1796269971.9157507, "line": "00:00:00:00:00:31 dev eth-host31 master br1000 "}
+{"unix_time": 1796269971.9988434, "line": "00:00:00:00:00:11 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269972.0000806, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269972.0017533, "line": "00:00:00:00:00:12 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269972.002409, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269972.0026205, "line": "00:00:00:00:00:22 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269972.0028582, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269972.003117, "line": "00:00:00:00:00:21 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269972.003323, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269972.1647656, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269972.1678817, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269972.1681337, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269972.1687868, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269972.1732578, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269972.1738496, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269972.1784155, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269972.181421, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269972.3592265, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269972.3593552, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269972.3598473, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269972.360116, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269972.4344969, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269972.4349878, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269972.4352376, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269972.4355183, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269972.7506242, "line": "Deleted 32:38:f1:c5:0b:30 dev eth-host12 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269972.7508059, "line": "Deleted 32:38:f1:c5:0b:30 dev eth-host12 master br1000 permanent"}
+{"unix_time": 1796269972.9297447, "line": "Deleted 4e:a2:95:d9:05:7e dev eth-host11 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269972.9303977, "line": "Deleted 4e:a2:95:d9:05:7e dev eth-host11 master br1000 permanent"}
+{"unix_time": 1796269975.35655, "line": "3e:4a:36:66:03:b9 dev eth-host21 master br1000 permanent"}
+{"unix_time": 1796269975.3601577, "line": "3e:4a:36:66:03:b9 dev eth-host21 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269975.3621209, "line": "ee:d1:22:cd:42:52 dev eth-host22 master br1000 permanent"}
+{"unix_time": 1796269975.367854, "line": "ee:d1:22:cd:42:52 dev eth-host22 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269975.3852494, "line": "00:00:00:00:00:32 dev vni1000 master br1000 "}
+{"unix_time": 1796269975.3870327, "line": "00:00:00:00:00:21 dev eth-host21 master br1000 "}
+{"unix_time": 1796269975.3971052, "line": "00:00:00:00:00:22 dev eth-host22 master br1000 "}
+{"unix_time": 1796269975.4020908, "line": "00:00:00:00:00:31 dev vni1000 master br1000 "}
+{"unix_time": 1796269975.5028458, "line": "00:00:00:00:00:32 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269975.5034304, "line": "00:00:00:00:00:32 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269975.5047174, "line": "00:00:00:00:00:32 dev vni1000 self "}
+{"unix_time": 1796269975.5051715, "line": "00:00:00:00:00:31 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269975.505773, "line": "00:00:00:00:00:31 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269975.5061233, "line": "00:00:00:00:00:31 dev vni1000 self "}
+{"unix_time": 1796269975.5067136, "line": "00:00:00:00:00:11 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269975.5075884, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269975.5078292, "line": "00:00:00:00:00:12 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269975.5081408, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269975.65389, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269975.660816, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269975.671741, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269975.6800656, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269975.6806712, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269975.6822875, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269975.6992486, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269975.7052968, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269975.999857, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269976.0021102, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269976.009258, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269976.145389, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269976.1460462, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269976.146366, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269976.148544, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269976.2735746, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269977.335281, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269977.3377383, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269977.519627, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269977.5202541, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269979.8160977, "line": "92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269979.8219306, "line": "92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269979.842622, "line": "9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269979.8433392, "line": "9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269979.8564014, "line": "00:00:00:00:00:32 dev eth-host32 master br1000 "}
+{"unix_time": 1796269979.8601544, "line": "00:00:00:00:00:22 dev vni1000 master br1000 "}
+{"unix_time": 1796269979.8673067, "line": "00:00:00:00:00:21 dev vni1000 master br1000 "}
+{"unix_time": 1796269979.8696978, "line": "00:00:00:00:00:31 dev eth-host31 master br1000 "}
+{"unix_time": 1796269979.9676487, "line": "00:00:00:00:00:22 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269979.9711208, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269979.9713736, "line": "00:00:00:00:00:21 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269979.971648, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269979.9719636, "line": "00:00:00:00:00:12 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269979.9722774, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269979.972762, "line": "00:00:00:00:00:11 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269979.9731188, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269980.120136, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269980.1202748, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269980.121792, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269980.1226528, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269980.1269221, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269980.1407022, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269980.1444213, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269980.1506586, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269980.2823062, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269980.2824857, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269980.28266, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269980.2827582, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269980.282888, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269980.2830079, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269980.2830927, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269980.283196, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269980.7551596, "line": "Deleted ee:d1:22:cd:42:52 dev eth-host22 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269980.758306, "line": "Deleted ee:d1:22:cd:42:52 dev eth-host22 master br1000 permanent"}
+{"unix_time": 1796269980.830133, "line": "Deleted 3e:4a:36:66:03:b9 dev eth-host21 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269980.8324654, "line": "Deleted 3e:4a:36:66:03:b9 dev eth-host21 master br1000 permanent"}
+{"unix_time": 1796269983.1545882, "line": "4e:a2:95:d9:05:7e dev eth-host11 master br1000 permanent"}
+{"unix_time": 1796269983.1654353, "line": "4e:a2:95:d9:05:7e dev eth-host11 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269983.168329, "line": "32:38:f1:c5:0b:30 dev eth-host12 master br1000 permanent"}
+{"unix_time": 1796269983.17367, "line": "32:38:f1:c5:0b:30 dev eth-host12 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269983.2090552, "line": "00:00:00:00:00:12 dev eth-host12 master br1000 "}
+{"unix_time": 1796269983.2201877, "line": "00:00:00:00:00:31 dev vni1000 master br1000 "}
+{"unix_time": 1796269983.223784, "line": "00:00:00:00:00:32 dev vni1000 master br1000 "}
+{"unix_time": 1796269983.2276626, "line": "00:00:00:00:00:11 dev eth-host11 master br1000 "}
+{"unix_time": 1796269983.3217134, "line": "00:00:00:00:00:31 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269983.3228827, "line": "00:00:00:00:00:31 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269983.323193, "line": "00:00:00:00:00:31 dev vni1000 self "}
+{"unix_time": 1796269983.3234346, "line": "00:00:00:00:00:32 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269983.3235738, "line": "00:00:00:00:00:32 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269983.3238316, "line": "00:00:00:00:00:32 dev vni1000 self "}
+{"unix_time": 1796269983.3239596, "line": "00:00:00:00:00:21 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269983.3241463, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269983.3243072, "line": "00:00:00:00:00:22 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269983.3245041, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269983.4787624, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269983.4800253, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269983.4826124, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269983.483646, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269983.487251, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269983.4883568, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269983.4907389, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269983.5029163, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269983.797386, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269983.7976522, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269983.797945, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269983.798172, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269983.7983398, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269983.7985697, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269983.7987645, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269983.7989058, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269984.258654, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269984.2623265, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269984.3199396, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269984.3236456, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269986.6611252, "line": "92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269986.6688545, "line": "92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269986.6751792, "line": "9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269986.6756468, "line": "9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269986.6984813, "line": "00:00:00:00:00:31 dev eth-host31 master br1000 "}
+{"unix_time": 1796269986.708361, "line": "00:00:00:00:00:12 dev vni1000 master br1000 "}
+{"unix_time": 1796269986.70916, "line": "00:00:00:00:00:32 dev eth-host32 master br1000 "}
+{"unix_time": 1796269986.7120879, "line": "00:00:00:00:00:11 dev vni1000 master br1000 "}
+{"unix_time": 1796269986.805939, "line": "00:00:00:00:00:12 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269986.8065004, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269986.8068879, "line": "00:00:00:00:00:11 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269986.8069856, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269986.8072124, "line": "00:00:00:00:00:21 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269986.8076057, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269986.8078005, "line": "00:00:00:00:00:22 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269986.808014, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269986.9662108, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269986.9665291, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269986.9822633, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269986.9924188, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269986.9929626, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269986.9934015, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269986.9943554, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269987.019618, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269987.222138, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269987.2227025, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269987.224528, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269987.2253845, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269987.226073, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269987.2266731, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269987.227389, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269987.227573, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269987.7413096, "line": "Deleted 32:38:f1:c5:0b:30 dev eth-host12 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269987.746967, "line": "Deleted 32:38:f1:c5:0b:30 dev eth-host12 master br1000 permanent"}
+{"unix_time": 1796269987.865832, "line": "Deleted 4e:a2:95:d9:05:7e dev eth-host11 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269987.867087, "line": "Deleted 4e:a2:95:d9:05:7e dev eth-host11 master br1000 permanent"}
+{"unix_time": 1796269990.193202, "line": "ee:d1:22:cd:42:52 dev eth-host22 master br1000 permanent"}
+{"unix_time": 1796269990.195332, "line": "ee:d1:22:cd:42:52 dev eth-host22 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269990.196792, "line": "3e:4a:36:66:03:b9 dev eth-host21 master br1000 permanent"}
+{"unix_time": 1796269990.1971545, "line": "3e:4a:36:66:03:b9 dev eth-host21 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269990.2331228, "line": "00:00:00:00:00:22 dev eth-host22 master br1000 "}
+{"unix_time": 1796269990.250723, "line": "00:00:00:00:00:21 dev eth-host21 master br1000 "}
+{"unix_time": 1796269990.2568724, "line": "00:00:00:00:00:32 dev vni1000 master br1000 "}
+{"unix_time": 1796269990.2686374, "line": "00:00:00:00:00:31 dev vni1000 master br1000 "}
+{"unix_time": 1796269990.3466206, "line": "00:00:00:00:00:11 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269990.3468995, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269990.3472335, "line": "00:00:00:00:00:12 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269990.3476245, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269990.3478308, "line": "00:00:00:00:00:32 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269990.348162, "line": "00:00:00:00:00:32 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269990.3487155, "line": "00:00:00:00:00:32 dev vni1000 self "}
+{"unix_time": 1796269990.349044, "line": "00:00:00:00:00:31 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269990.3492482, "line": "00:00:00:00:00:31 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269990.3497589, "line": "00:00:00:00:00:31 dev vni1000 self "}
+{"unix_time": 1796269990.5102615, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269990.5133703, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269990.5402813, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269990.54061, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269990.580859, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269990.5952277, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269990.6021662, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269990.6050255, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269990.8094914, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269990.8111155, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269990.8112404, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269990.8114336, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269990.8115616, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269990.8117383, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269990.811899, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269990.8120692, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269991.3045728, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269991.3075411, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269991.3190467, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269991.319363, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269993.687689, "line": "92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269993.7067804, "line": "92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269993.7166483, "line": "9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
+{"unix_time": 1796269993.7288938, "line": "9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269993.7398937, "line": "00:00:00:00:00:32 dev eth-host32 master br1000 "}
+{"unix_time": 1796269993.761237, "line": "00:00:00:00:00:21 dev vni1000 master br1000 "}
+{"unix_time": 1796269993.7686913, "line": "00:00:00:00:00:22 dev vni1000 master br1000 "}
+{"unix_time": 1796269993.769129, "line": "00:00:00:00:00:31 dev eth-host31 master br1000 "}
+{"unix_time": 1796269993.8341641, "line": "00:00:00:00:00:12 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269993.8344347, "line": "00:00:00:00:00:12 dev vni1000 self "}
+{"unix_time": 1796269993.8349507, "line": "00:00:00:00:00:11 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269993.8351502, "line": "00:00:00:00:00:11 dev vni1000 self "}
+{"unix_time": 1796269993.835648, "line": "00:00:00:00:00:21 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269993.8360033, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269993.836285, "line": "00:00:00:00:00:22 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269993.836719, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269993.9942958, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269994.0003564, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269994.004943, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269994.010162, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269994.0224028, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269994.0250688, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269994.0253325, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269994.0281005, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269994.276319, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269994.2768624, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269994.2782009, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269994.2783897, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269994.370541, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269994.3708599, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269994.371061, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269994.3712082, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269994.8543167, "line": "Deleted ee:d1:22:cd:42:52 dev eth-host22 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269994.8550153, "line": "Deleted ee:d1:22:cd:42:52 dev eth-host22 master br1000 permanent"}
+{"unix_time": 1796269994.8686562, "line": "Deleted 3e:4a:36:66:03:b9 dev eth-host21 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269994.8689682, "line": "Deleted 3e:4a:36:66:03:b9 dev eth-host21 master br1000 permanent"}
+{"unix_time": 1796269997.3125193, "line": "32:38:f1:c5:0b:30 dev eth-host12 master br1000 permanent"}
+{"unix_time": 1796269997.318853, "line": "32:38:f1:c5:0b:30 dev eth-host12 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269997.3254187, "line": "4e:a2:95:d9:05:7e dev eth-host11 master br1000 permanent"}
+{"unix_time": 1796269997.325735, "line": "4e:a2:95:d9:05:7e dev eth-host11 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269997.3446374, "line": "00:00:00:00:00:32 dev vni1000 master br1000 "}
+{"unix_time": 1796269997.349823, "line": "00:00:00:00:00:12 dev eth-host12 master br1000 "}
+{"unix_time": 1796269997.3528354, "line": "00:00:00:00:00:11 dev eth-host11 master br1000 "}
+{"unix_time": 1796269997.353028, "line": "00:00:00:00:00:31 dev vni1000 master br1000 "}
+{"unix_time": 1796269997.4508052, "line": "00:00:00:00:00:21 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269997.4510663, "line": "00:00:00:00:00:21 dev vni1000 self "}
+{"unix_time": 1796269997.451356, "line": "00:00:00:00:00:22 dev vni1000 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269997.4516432, "line": "00:00:00:00:00:22 dev vni1000 self "}
+{"unix_time": 1796269997.4518661, "line": "00:00:00:00:00:32 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269997.4521706, "line": "00:00:00:00:00:32 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269997.4524832, "line": "00:00:00:00:00:32 dev vni1000 self "}
+{"unix_time": 1796269997.452714, "line": "00:00:00:00:00:31 dev vni1000 extern_learn master br1000 "}
+{"unix_time": 1796269997.4530332, "line": "00:00:00:00:00:31 dev vni1000 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269997.4531856, "line": "00:00:00:00:00:31 dev vni1000 self "}
+{"unix_time": 1796269997.6103003, "line": "Deleted de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269997.6142416, "line": "Deleted de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269997.6206808, "line": "Deleted de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269997.6234968, "line": "Deleted de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269997.633418, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269997.639108, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269997.670293, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269997.6735861, "line": "Deleted 0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269997.762669, "line": "0e:84:07:b9:c9:da dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269997.762816, "line": "0e:84:07:b9:c9:da dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269997.7628858, "line": "0e:84:07:b9:c9:da dev vni500 dst 10.0.0.2 self extern_learn "}
+{"unix_time": 1796269997.7632108, "line": "0e:84:07:b9:c9:da dev vni500 self "}
+{"unix_time": 1796269997.8183846, "line": "de:80:44:21:b1:bc dev vni500 extern_learn master br500 "}
+{"unix_time": 1796269997.8184805, "line": "de:80:44:21:b1:bc dev vni500 vlan 1 extern_learn master br500 "}
+{"unix_time": 1796269997.8191245, "line": "de:80:44:21:b1:bc dev vni500 dst 10.0.0.3 self extern_learn "}
+{"unix_time": 1796269997.8196955, "line": "de:80:44:21:b1:bc dev vni500 self "}
+{"unix_time": 1796269998.2066586, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269998.2069328, "line": "Deleted 92:9e:33:1d:32:a9 dev eth-host32 master br1000 permanent"}
+{"unix_time": 1796269998.3396382, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 vlan 1 master br1000 permanent"}
+{"unix_time": 1796269998.3402936, "line": "Deleted 9e:41:57:2d:48:ac dev eth-host31 master br1000 permanent"}
